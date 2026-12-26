@@ -30,4 +30,4 @@ El corpus está bien alineado en cuatro grupos: CPLI/FPIC y conflicto extractivo
 
 ## Estado y siguiente versión
 
-Esta es una revisión, no una edición silenciosa del manuscrito. La correspondencia exhaustiva cita-por-cita requiere cotejar los 50 apellidos/años contra el cuerpo del documento y resolver la revista destino para aplicar su estilo. No se alteró el DOCX/PDF original.
+Este documento registra los hallazgos de la auditoría inicial. La revisión editorial y de citas se aplicó en `versiones/AI_CPLI_Colombia_v1.1_revision_citas.docx`; sus cambios, límites y fuentes pendientes están en `AUDITORIA_VERSION_1.1.md`. La versión 1.1 reduce afirmaciones no verificables, agrega fuentes institucionales sin DOI y delimita el alcance metodológico. La maquetación todavía requiere revisión visual cuando haya un renderizador de DOCX disponible.
