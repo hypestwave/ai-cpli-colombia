@@ -1,0 +1,61 @@
+Citation/reference audit (Crossref DOI lookup)
+DOCX refs parsed: 50
+DOIs in DOCX references: 50
+DOIs in curated TXT: 146
+DOI sets equal: False
+
+01. 10.1080/01944366908977225 | A Ladder Of Citizen Participation | Journal of the American Institute of Planners | [1969, 7] | OK
+02. 10.1191/1478088706qp063oa | Using thematic analysis in psychology | Qualitative Research in Psychology | [2006, 1] | OK
+03. 10.1136/bmj.n71 | The PRISMA 2020 statement: an updated guideline for reporting systematic reviews | BMJ | [2021, 3, 29] | OK
+04. 10.1371/journal.pmed.1000097 | Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement | PLoS Medicine | [2009, 7, 21] | OK
+05. 10.1080/1364557032000119616 | Scoping studies: towards a methodological framework | International Journal of Social Research Methodology | [2005, 2] | OK
+06. 10.1177/026858098700200401 | The Application of Participatory Action-Research in Latin America | International Sociology | [1987, 12] | OK
+07. 10.1111/j.0012-155X.2004.00374.x | Is Good Policy Unimplementable? Reflections on the Ethnography of Aid Policy and Practice | Development and Change | [2004, 9] | OK
+08. 10.1177/0268580900015002005 | Coloniality of Power and Eurocentrism in Latin America | International Sociology | [2000, 6] | OK
+09. 10.1007/s11625-015-0297-5 | Degrowth, postdevelopment, and transitions: a preliminary conversation | Sustainability Science | [2015, 7] | OK
+10. 10.5040/9781350225282 |  |  | [] | list index out of range
+11. 10.1016/j.envsci.2004.02.004 | Conservation policy and indigenous peoples | Environmental Science &amp; Policy | [2004, 6] | OK
+12. 10.1080/13642987.2011.597746 | Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples: developments and challenges ahead | The International Journal of Human Rights | [2012, 1] | OK
+13. 10.1080/14615517.2013.780373 | Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent | Impact Assessment and Project Appraisal | [2013, 6] | OK
+14. 10.1016/j.resourpol.2012.06.016 | Social licence and mining: A critical perspective | Resources Policy | [2013, 3] | OK
+15. 10.1016/j.resourpol.2012.04.002 | Exploring the origins of ‘social license to operate’ in the mining sector: Perspectives from governance and sustainability theories | Resources Policy | [2012, 9] | OK
+16. 10.1073/pnas.1405135111 | Conflict translates environmental and social risk into business costs | Proceedings of the National Academy of Sciences | [2014, 5, 27] | OK
+17. 10.1111/j.1467-7660.2008.00517.x | Contention and Ambiguity: Mining and the Possibilities of Development | Development and Change | [2008, 11] | OK
+18. 10.1111/j.1471-0366.2011.00326.x | The Defence of Community in the Anti-Mining Movement of Guatemala | Journal of Agrarian Change | [2011, 10] | OK
+19. 10.5751/ES-05894-180421 | Perception and Interpretation of Climate Change among Quechua Farmers of Bolivia: Indigenous Knowledge as a Resource for Adaptive Capacity | Ecology and Society | [2013] | OK
+20. 10.1038/nclimate2954 | Including indigenous knowledge and experience in IPCC assessment reports | Nature Climate Change | [2016, 4] | OK
+21. 10.1177/2514848618777621 | Indigenous science (fiction) for the Anthropocene: Ancestral dystopias and fantasies of climate change crises | Environment and Planning E: Nature and Space | [2018, 3] | OK
+22. 10.4337/9781843765486 |  |  | [] | list index out of range
+23. 10.2458/v22i1.21108 | Mapping the frontiers and front lines of global environmental justice: the EJAtlas | Journal of Political Ecology | [2015, 12, 1] | OK
+24. 10.1017/9781009325844 |  |  | [] | list index out of range
+25. 10.5334/dsj-2020-043 | The CARE Principles for Indigenous Data Governance | Data Science Journal | [2020, 11, 4] | OK
+26. 10.22459/CAEPR38.11.2016 |  |  | [] | list index out of range
+27. 10.1080/13645579.2018.1531228 | Indigenous data, indigenous methodologies and indigenous data sovereignty | International Journal of Social Research Methodology | [2019, 5, 4] | OK
+28. 10.47622/9781928331957 |  |  | [] | list index out of range
+29. 10.4324/9780203413845 |  |  | [] | list index out of range
+30. 10.1177/2053951715622512 | How the machine ‘thinks’: Understanding opacity in machine learning algorithms | Big Data &amp; Society | [2016, 6, 1] | OK
+31. 10.1038/nature14539 | Deep learning | Nature | [2015, 5, 28] | OK
+32. 10.1016/j.respol.2013.05.008 | Developing a framework for responsible innovation | Research Policy | [2013, 11] | OK
+33. 10.48550/arXiv.2005.14165 |  |  | [] | HTTP Error 404: Not Found
+34. 10.48550/arXiv.2108.07258 |  |  | [] | HTTP Error 404: Not Found
+35. 10.1145/3442188.3445922 | On the Dangers of Stochastic Parrots | Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency | [2021, 3, 3] | OK
+36. 10.1007/s11023-018-9482-5 | AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations | Minds and Machines | [2018, 12] | OK
+37. 10.1038/s42256-019-0088-2 | The global landscape of AI ethics guidelines | Nature Machine Intelligence | [2019, 9, 2] | OK
+38. 10.1038/s42256-019-0114-4 | Principles alone cannot guarantee ethical AI | Nature Machine Intelligence | [2019, 11, 4] | OK
+39. 10.1038/s42256-019-0048-x | Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead | Nature Machine Intelligence | [2019, 5, 13] | OK
+40. 10.1145/3457607 | A Survey on Bias and Fairness in Machine Learning | ACM Computing Surveys | [2022, 7, 31] | OK
+41. 10.1145/3287560.3287598 | Fairness and Abstraction in Sociotechnical Systems | Proceedings of the Conference on Fairness, Accountability, and Transparency | [2019, 1, 29] | OK
+42. 10.1145/3458723 | Datasheets for datasets | Communications of the ACM | [2021, 12] | OK
+43. 10.1145/3287560.3287596 | Model Cards for Model Reporting | Proceedings of the Conference on Fairness, Accountability, and Transparency | [2019, 1, 29] | OK
+44. 10.1145/3351095.3372873 | Closing the AI accountability gap | Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency | [2020, 1, 27] | OK
+45. 10.2139/ssrn.3063289 | Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR | SSRN Electronic Journal | [] | OK
+46. 10.1186/s41018-020-00072-6 | Big data, privacy and COVID-19 – learning from humanitarian expertise in data protection | Journal of International Humanitarian Action | [2020, 12] | OK
+47. 10.1016/j.xinn.2021.100179 | Artificial intelligence: A powerful paradigm for scientific research | The Innovation | [2021, 11] | OK
+48. 10.1038/538311a | There is a blind spot in AI research | Nature | [2016, 10, 20] | OK
+49. 10.1038/d41586-018-05707-8 | AI can be sexist and racist — it’s time to make it fair | Nature | [2018, 7, 19] | OK
+50. 10.1017/CBO9780511807763 |  |  | [] | list index out of range
+
+IN-TEXT AUTHOR-YEAR CITATION TOKENS (sample/deduplicated):
+Braun & Clarke, 2006
+Ostrom, 1990
+Wachter et al., 2017
