@@ -1,0 +1,1814 @@
+[
+  {
+    "fallback_reference": "Arnstein, S. R. (1969). A ladder of citizen participation. Journal of the American Institute of Planners, 35(4), 216-224.",
+    "doi": "10.1080/01944366908977225",
+    "theme": "participacion",
+    "crossref": {
+      "title": "A Ladder Of Citizen Participation",
+      "container": "Journal of the American Institute of Planners",
+      "publisher": "Informa UK Limited",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/01944366908977225",
+      "issued": 1969,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "A Ladder Of Citizen Participation",
+      "year": 1969,
+      "landing": "https://doi.org/10.1080/01944366908977225",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": []
+    },
+    "title_score": 0.462,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Arnstein, S. R. (1969). A ladder of citizen participation. Journal of the American Institute of Planners, 35(4), 216-224. https://doi.org/10.1080/01944366908977225",
+    "number": 1,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101.",
+    "doi": "10.1191/1478088706qp063oa",
+    "theme": "metodologia",
+    "crossref": {
+      "title": "Using thematic analysis in psychology",
+      "container": "Qualitative Research in Psychology",
+      "publisher": "Informa UK Limited",
+      "url": "https://www.tandfonline.com/doi/full/10.1191/1478088706qp063oa",
+      "issued": 2006,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Using thematic analysis in psychology",
+      "year": 2006,
+      "landing": "https://doi.org/10.1191/1478088706qp063oa",
+      "pdf": "https://www.tandfonline.com/doi/abs/10.1191/1478088706qp063oa",
+      "is_oa": true,
+      "institutions": [
+        "University of Auckland",
+        "University of the West of England"
+      ]
+    },
+    "title_score": 0.521,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101. https://doi.org/10.1191/1478088706qp063oa",
+    "number": 2,
+    "pdf_candidates": [
+      "https://www.tandfonline.com/doi/abs/10.1191/1478088706qp063oa"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Page, M. J., et al. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ, 372, n71.",
+    "doi": "10.1136/bmj.n71",
+    "theme": "metodologia",
+    "crossref": {
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "container": "BMJ",
+      "publisher": "BMJ",
+      "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.n71",
+      "issued": 2021,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "year": 2021,
+      "landing": "https://doi.org/10.1136/bmj.n71",
+      "pdf": "https://www.bmj.com/content/bmj/372/bmj.n71.full.pdf",
+      "is_oa": true,
+      "institutions": [
+        "Academy of Medicine",
+        "American University of Beirut",
+        "Bond University",
+        "Brigham and Women's Hospital",
+        "Bruyère",
+        "Centre de Recherche Épidémiologie et Statistique",
+        "Cochrane",
+        "Harvard University",
+        "Impact",
+        "Indiana University Bloomington",
+        "Inserm",
+        "Johns Hopkins University",
+        "Leeds and York Partnership NHS Foundation Trust",
+        "Li Ka Shing Foundation",
+        "McMaster University",
+        "Monash Health",
+        "Monash University",
+        "Odense University Hospital",
+        "Oregon Health & Science University",
+        "Ottawa Hospital",
+        "Ottawa Hospital Research Institute",
+        "Public Health Ontario",
+        "Queen's University",
+        "St. Michael's Hospital",
+        "The University of Texas at San Antonio Health Science Center",
+        "Unity Health Toronto",
+        "University College London",
+        "University of Amsterdam",
+        "University of Bristol",
+        "University of Colorado Denver",
+        "University of Ottawa",
+        "University of Southern Denmark",
+        "University of Toronto",
+        "University of York",
+        "Université Paris Cité"
+      ]
+    },
+    "title_score": 0.832,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Harvard University",
+      "Johns Hopkins University",
+      "Unity Health Toronto",
+      "University College London",
+      "University of Amsterdam",
+      "University of Toronto"
+    ],
+    "apa": "Page, M. J., et al. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ, 372, n71. https://doi.org/10.1136/bmj.n71",
+    "number": 3,
+    "pdf_candidates": [
+      "https://www.bmj.com/content/bmj/372/bmj.n71.full.pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Moher, D., et al. (2009). Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. PLoS Medicine, 6(7), e1000097.",
+    "doi": "10.1371/journal.pmed.1000097",
+    "theme": "metodologia",
+    "crossref": {
+      "title": "Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement",
+      "container": "PLoS Medicine",
+      "publisher": "Public Library of Science (PLoS)",
+      "url": "https://dx.plos.org/10.1371/journal.pmed.1000097",
+      "issued": 2009,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement",
+      "year": 2009,
+      "landing": "https://doi.org/10.1371/journal.pmed.1000097",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": [
+        "Mario Negri Institute for Pharmacological Research",
+        "Ottawa Hospital",
+        "Ottawa Hospital Research Institute",
+        "University of Modena and Reggio Emilia",
+        "University of Ottawa",
+        "University of Oxford"
+      ]
+    },
+    "title_score": 0.791,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "University of Oxford"
+    ],
+    "apa": "Moher, D., et al. (2009). Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. PLoS Medicine, 6(7), e1000097. https://doi.org/10.1371/journal.pmed.1000097",
+    "number": 4,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Arksey, H., & O'Malley, L. (2005). Scoping studies: towards a methodological framework. International Journal of Social Research Methodology, 8(1), 19-32.",
+    "doi": "10.1080/1364557032000119616",
+    "theme": "metodologia",
+    "crossref": {
+      "title": "Scoping studies: towards a methodological framework",
+      "container": "International Journal of Social Research Methodology",
+      "publisher": "Informa UK Limited",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/1364557032000119616",
+      "issued": 2005,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Scoping studies: towards a methodological framework",
+      "year": 2005,
+      "landing": "https://doi.org/10.1080/1364557032000119616",
+      "pdf": "https://eprints.whiterose.ac.uk/1618/1/Scopingstudies.pdf",
+      "is_oa": true,
+      "institutions": [
+        "University of York"
+      ]
+    },
+    "title_score": 0.532,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Arksey, H., & O'Malley, L. (2005). Scoping studies: towards a methodological framework. International Journal of Social Research Methodology, 8(1), 19-32. https://doi.org/10.1080/1364557032000119616",
+    "number": 5,
+    "pdf_candidates": [
+      "https://eprints.whiterose.ac.uk/1618/1/Scopingstudies.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\05_scoping_studies_towards_a_methodological_framework.pdf"
+  },
+  {
+    "fallback_reference": "Fals Borda, O. (1987). The application of participatory action-research in Latin America. International Sociology, 2(4), 329-347.",
+    "doi": "10.1177/026858098700200401",
+    "theme": "metodologia",
+    "crossref": {
+      "title": "The Application of Participatory Action-Research in Latin America",
+      "container": "International Sociology",
+      "publisher": "SAGE Publications",
+      "url": "https://journals.sagepub.com/doi/10.1177/026858098700200401",
+      "issued": 1987,
+      "pdf_links": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/026858098700200401"
+      ]
+    },
+    "openalex": {
+      "title": "The Application of Participatory Action-Research in Latin America",
+      "year": 1987,
+      "landing": "https://doi.org/10.1177/026858098700200401",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": []
+    },
+    "title_score": 0.707,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Fals Borda, O. (1987). The application of participatory action-research in Latin America. International Sociology, 2(4), 329-347. https://doi.org/10.1177/026858098700200401",
+    "number": 6,
+    "pdf_candidates": [
+      "https://journals.sagepub.com/doi/pdf/10.1177/026858098700200401"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Mosse, D. (2004). Is good policy unimplementable? Development and Change, 35(4), 639-671.",
+    "doi": "10.1111/j.0012-155X.2004.00374.x",
+    "theme": "politica_publica",
+    "crossref": {
+      "title": "Is Good Policy Unimplementable? Reflections on the Ethnography of Aid Policy and Practice",
+      "container": "Development and Change",
+      "publisher": "Wiley",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.0012-155X.2004.00374.x",
+      "issued": 2004,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Is Good Policy Unimplementable? Reflections on the Ethnography of Aid Policy and Practice",
+      "year": 2004,
+      "landing": "https://doi.org/10.1111/j.0012-155x.2004.00374.x",
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.0012-155X.2004.00374.x",
+      "is_oa": true,
+      "institutions": [
+        "SOAS University of London",
+        "University of London"
+      ]
+    },
+    "title_score": 0.479,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Mosse, D. (2004). Is good policy unimplementable? Development and Change, 35(4), 639-671. https://doi.org/10.1111/j.0012-155X.2004.00374.x",
+    "number": 7,
+    "pdf_candidates": [
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.0012-155X.2004.00374.x"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Quijano, A. (2000). Coloniality of power and Eurocentrism in Latin America. International Sociology, 15(2), 215-232.",
+    "doi": "10.1177/0268580900015002005",
+    "theme": "decolonialidad",
+    "crossref": {
+      "title": "Coloniality of Power and Eurocentrism in Latin America",
+      "container": "International Sociology",
+      "publisher": "SAGE Publications",
+      "url": "https://journals.sagepub.com/doi/10.1177/0268580900015002005",
+      "issued": 2000,
+      "pdf_links": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/0268580900015002005"
+      ]
+    },
+    "openalex": {
+      "title": "Coloniality of Power and Eurocentrism in Latin America",
+      "year": 2000,
+      "landing": "https://doi.org/10.1177/0268580900015002005",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Binghamton University"
+      ]
+    },
+    "title_score": 0.675,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Quijano, A. (2000). Coloniality of power and Eurocentrism in Latin America. International Sociology, 15(2), 215-232. https://doi.org/10.1177/0268580900015002005",
+    "number": 8,
+    "pdf_candidates": [
+      "https://journals.sagepub.com/doi/pdf/10.1177/0268580900015002005"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Escobar, A. (2015). Degrowth, postdevelopment, and transitions: a preliminary conversation. Sustainability Science, 10, 451-462.",
+    "doi": "10.1007/s11625-015-0297-5",
+    "theme": "decolonialidad",
+    "crossref": {
+      "title": "Degrowth, postdevelopment, and transitions: a preliminary conversation",
+      "container": "Sustainability Science",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "http://link.springer.com/10.1007/s11625-015-0297-5",
+      "issued": 2015,
+      "pdf_links": [
+        "http://link.springer.com/content/pdf/10.1007/s11625-015-0297-5.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "Degrowth, postdevelopment, and transitions: a preliminary conversation",
+      "year": 2015,
+      "landing": "https://doi.org/10.1007/s11625-015-0297-5",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Universidad del Valle",
+        "University of North Carolina at Chapel Hill"
+      ]
+    },
+    "title_score": 0.732,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Escobar, A. (2015). Degrowth, postdevelopment, and transitions: a preliminary conversation. Sustainability Science, 10, 451-462. https://doi.org/10.1007/s11625-015-0297-5",
+    "number": 9,
+    "pdf_candidates": [
+      "http://link.springer.com/content/pdf/10.1007/s11625-015-0297-5.pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Tuhiwai Smith, L. (2021). Decolonizing Methodologies: Research and Indigenous Peoples. Bloomsbury Academic.",
+    "doi": "10.5040/9781350225282",
+    "theme": "decolonialidad",
+    "crossref": {
+      "title": "Decolonizing Methodologies",
+      "container": null,
+      "publisher": "Zed Books",
+      "url": "https://www.bloomsburycollections.com/monograph?docid=b-9781350225282",
+      "issued": 2021,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Decolonizing Methodologies",
+      "year": 2021,
+      "landing": "https://doi.org/10.5040/9781350225282",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": []
+    },
+    "title_score": 0.416,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Tuhiwai Smith, L. (2021). Decolonizing Methodologies: Research and Indigenous Peoples. Bloomsbury Academic. https://doi.org/10.5040/9781350225282",
+    "number": 10,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Colchester, M. (2004). Conservation policy and indigenous peoples. Environmental Science & Policy, 7(3), 145-153.",
+    "doi": "10.1016/j.envsci.2004.02.004",
+    "theme": "fpic",
+    "crossref": {
+      "title": "Conservation policy and indigenous peoples",
+      "container": "Environmental Science &amp; Policy",
+      "publisher": "Elsevier BV",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1462901104000322",
+      "issued": 2004,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Conservation policy and indigenous peoples",
+      "year": 2004,
+      "landing": "https://doi.org/10.1016/j.envsci.2004.02.004",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": []
+    },
+    "title_score": 0.587,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Colchester, M. (2004). Conservation policy and indigenous peoples. Environmental Science & Policy, 7(3), 145-153. https://doi.org/10.1016/j.envsci.2004.02.004",
+    "number": 11,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Barelli, M. (2012). Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples. International Journal of Human Rights, 16(1), 1-24.",
+    "doi": "10.1080/13642987.2011.597746",
+    "theme": "fpic",
+    "crossref": {
+      "title": "Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples: developments and challenges ahead",
+      "container": "The International Journal of Human Rights",
+      "publisher": "Informa UK Limited",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/13642987.2011.597746",
+      "issued": 2012,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples: developments and challenges ahead",
+      "year": 2012,
+      "landing": "https://doi.org/10.1080/13642987.2011.597746",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": [
+        "City, University of London"
+      ]
+    },
+    "title_score": 0.731,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Barelli, M. (2012). Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples. International Journal of Human Rights, 16(1), 1-24. https://doi.org/10.1080/13642987.2011.597746",
+    "number": 12,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Hanna, P., & Vanclay, F. (2013). Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent. Impact Assessment and Project Appraisal, 31(2), 146-157.",
+    "doi": "10.1080/14615517.2013.780373",
+    "theme": "fpic",
+    "crossref": {
+      "title": "Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent",
+      "container": "Impact Assessment and Project Appraisal",
+      "publisher": "Informa UK Limited",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/14615517.2013.780373",
+      "issued": 2013,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent",
+      "year": 2013,
+      "landing": "https://doi.org/10.1080/14615517.2013.780373",
+      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/14615517.2013.780373?needAccess=true",
+      "is_oa": true,
+      "institutions": [
+        "University of Groningen"
+      ]
+    },
+    "title_score": 0.683,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Hanna, P., & Vanclay, F. (2013). Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent. Impact Assessment and Project Appraisal, 31(2), 146-157. https://doi.org/10.1080/14615517.2013.780373",
+    "number": 13,
+    "pdf_candidates": [
+      "https://www.tandfonline.com/doi/pdf/10.1080/14615517.2013.780373?needAccess=true"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Owen, J. R., & Kemp, D. (2013). Social licence and mining: A critical perspective. Resources Policy, 38(1), 29-35.",
+    "doi": "10.1016/j.resourpol.2012.06.016",
+    "theme": "mineria",
+    "crossref": {
+      "title": "Social licence and mining: A critical perspective",
+      "container": "Resources Policy",
+      "publisher": "Elsevier BV",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0301420712000529",
+      "issued": 2013,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Social licence and mining: A critical perspective",
+      "year": 2012,
+      "landing": "https://doi.org/10.1016/j.resourpol.2012.06.016",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "The University of Queensland"
+      ]
+    },
+    "title_score": 0.662,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Owen, J. R., & Kemp, D. (2013). Social licence and mining: A critical perspective. Resources Policy, 38(1), 29-35. https://doi.org/10.1016/j.resourpol.2012.06.016",
+    "number": 14,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Prno, J., & Slocombe, D. S. (2012). Exploring the origins of social license to operate in the mining sector. Resources Policy, 37(3), 346-357.",
+    "doi": "10.1016/j.resourpol.2012.04.002",
+    "theme": "mineria",
+    "crossref": {
+      "title": "Exploring the origins of ‘social license to operate’ in the mining sector: Perspectives from governance and sustainability theories",
+      "container": "Resources Policy",
+      "publisher": "Elsevier BV",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0301420712000311",
+      "issued": 2012,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Exploring the origins of ‘social license to operate’ in the mining sector: Perspectives from governance and sustainability theories",
+      "year": 2012,
+      "landing": "https://doi.org/10.1016/j.resourpol.2012.04.002",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Wilfrid Laurier University"
+      ]
+    },
+    "title_score": 0.654,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Prno, J., & Slocombe, D. S. (2012). Exploring the origins of social license to operate in the mining sector. Resources Policy, 37(3), 346-357. https://doi.org/10.1016/j.resourpol.2012.04.002",
+    "number": 15,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Franks, D. M., et al. (2014). Conflict translates environmental and social risk into business costs. Proceedings of the National Academy of Sciences, 111(21), 7576-7581.",
+    "doi": "10.1073/pnas.1405135111",
+    "theme": "mineria",
+    "crossref": {
+      "title": "Conflict translates environmental and social risk into business costs",
+      "container": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "url": "https://pnas.org/doi/full/10.1073/pnas.1405135111",
+      "issued": 2014,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Conflict translates environmental and social risk into business costs",
+      "year": 2014,
+      "landing": "https://doi.org/10.1073/pnas.1405135111",
+      "pdf": "https://www.pnas.org/content/pnas/111/21/7576.full.pdf",
+      "is_oa": true,
+      "institutions": [
+        "Centro Peruano de Estudios Sociales",
+        "Clark University",
+        "The University of Queensland",
+        "University of Manchester",
+        "University of Vermont"
+      ]
+    },
+    "title_score": 0.613,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Franks, D. M., et al. (2014). Conflict translates environmental and social risk into business costs. Proceedings of the National Academy of Sciences, 111(21), 7576-7581. https://doi.org/10.1073/pnas.1405135111",
+    "number": 16,
+    "pdf_candidates": [
+      "https://www.pnas.org/content/pnas/111/21/7576.full.pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Bebbington, A., et al. (2008). Contention and ambiguity: Mining and the possibilities of development. Development and Change, 39(6), 887-914.",
+    "doi": "10.1111/j.1467-7660.2008.00517.x",
+    "theme": "mineria",
+    "crossref": {
+      "title": "Contention and Ambiguity: Mining and the Possibilities of Development",
+      "container": "Development and Change",
+      "publisher": "Wiley",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-7660.2008.00517.x",
+      "issued": 2008,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Contention and Ambiguity: Mining and the Possibilities of Development",
+      "year": 2008,
+      "landing": "https://doi.org/10.1111/j.1467-7660.2008.00517.x",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Centro Peruano de Estudios Sociales",
+        "Dirección de Investigación y Desarrollo",
+        "United States Congress",
+        "Universidad Andina del Cusco"
+      ]
+    },
+    "title_score": 0.694,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Bebbington, A., et al. (2008). Contention and ambiguity: Mining and the possibilities of development. Development and Change, 39(6), 887-914. https://doi.org/10.1111/j.1467-7660.2008.00517.x",
+    "number": 17,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Urkidi, L. (2011). The defence of community in the anti-mining movement of Guatemala. Journal of Agrarian Change, 11(4), 556-580.",
+    "doi": "10.1111/j.1471-0366.2011.00326.x",
+    "theme": "mineria",
+    "crossref": {
+      "title": "The Defence of Community in the Anti-Mining Movement of Guatemala",
+      "container": "Journal of Agrarian Change",
+      "publisher": "Wiley",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1471-0366.2011.00326.x",
+      "issued": 2011,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "The Defence of Community in the Anti-Mining Movement of Guatemala",
+      "year": 2011,
+      "landing": "https://doi.org/10.1111/j.1471-0366.2011.00326.x",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Universitat Autònoma de Barcelona"
+      ]
+    },
+    "title_score": 0.707,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Urkidi, L. (2011). The defence of community in the anti-mining movement of Guatemala. Journal of Agrarian Change, 11(4), 556-580. https://doi.org/10.1111/j.1471-0366.2011.00326.x",
+    "number": 18,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Boillat, S., & Berkes, F. (2013). Perception and interpretation of climate change among Quechua farmers of Bolivia. Ecology and Society, 18(4), 21.",
+    "doi": "10.5751/ES-05894-180421",
+    "theme": "conocimiento_indigena",
+    "crossref": {
+      "title": "Perception and Interpretation of Climate Change among Quechua Farmers of Bolivia: Indigenous Knowledge as a Resource for Adaptive Capacity",
+      "container": "Ecology and Society",
+      "publisher": "Resilience Alliance, Inc.",
+      "url": "http://www.ecologyandsociety.org/vol18/iss4/art21/",
+      "issued": 2013,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Perception and Interpretation of Climate Change among Quechua Farmers of Bolivia: Indigenous Knowledge as a Resource for Adaptive Capacity",
+      "year": 2013,
+      "landing": "https://doi.org/10.5751/es-05894-180421",
+      "pdf": "https://www.ecologyandsociety.org/vol18/iss4/art21/ES-2013-5894.pdf",
+      "is_oa": true,
+      "institutions": [
+        "Natural Resources Institute",
+        "University of Manitoba"
+      ]
+    },
+    "title_score": 0.699,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Boillat, S., & Berkes, F. (2013). Perception and interpretation of climate change among Quechua farmers of Bolivia. Ecology and Society, 18(4), 21. https://doi.org/10.5751/ES-05894-180421",
+    "number": 19,
+    "pdf_candidates": [
+      "https://www.ecologyandsociety.org/vol18/iss4/art21/ES-2013-5894.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\19_perception_and_interpretation_of_climate_change_among_quechua_farmers_of_bolivia_indigenous_knowledg.pdf"
+  },
+  {
+    "fallback_reference": "Ford, J. D., et al. (2016). Including indigenous knowledge and experience in IPCC assessment reports. Nature Climate Change, 6, 349-353.",
+    "doi": "10.1038/nclimate2954",
+    "theme": "conocimiento_indigena",
+    "crossref": {
+      "title": "Including indigenous knowledge and experience in IPCC assessment reports",
+      "container": "Nature Climate Change",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://www.nature.com/articles/nclimate2954",
+      "issued": 2016,
+      "pdf_links": [
+        "http://www.nature.com/articles/nclimate2954.pdf",
+        "http://www.nature.com/articles/nclimate2954.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "Including indigenous knowledge and experience in IPCC assessment reports",
+      "year": 2016,
+      "landing": "https://doi.org/10.1038/nclimate2954",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Cape Breton University",
+        "McGill University",
+        "UNESCO",
+        "University of the Sunshine Coast"
+      ]
+    },
+    "title_score": 0.735,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Ford, J. D., et al. (2016). Including indigenous knowledge and experience in IPCC assessment reports. Nature Climate Change, 6, 349-353. https://doi.org/10.1038/nclimate2954",
+    "number": 20,
+    "pdf_candidates": [
+      "http://www.nature.com/articles/nclimate2954.pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Whyte, K. P. (2018). Indigenous science fiction for the Anthropocene: Ancestral dystopias and fantasies of climate change crises. Environment and Planning E: Nature and Space, 1(1-2), 224-242.",
+    "doi": "10.1177/2514848618777621",
+    "theme": "conocimiento_indigena",
+    "crossref": {
+      "title": "Indigenous science (fiction) for the Anthropocene: Ancestral dystopias and fantasies of climate change crises",
+      "container": "Environment and Planning E: Nature and Space",
+      "publisher": "SAGE Publications",
+      "url": "https://journals.sagepub.com/doi/10.1177/2514848618777621",
+      "issued": 2018,
+      "pdf_links": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/2514848618777621"
+      ]
+    },
+    "openalex": {
+      "title": "Indigenous science (fiction) for the Anthropocene: Ancestral dystopias and fantasies of climate change crises",
+      "year": 2018,
+      "landing": "https://doi.org/10.1177/2514848618777621",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Michigan State University"
+      ]
+    },
+    "title_score": 0.744,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Michigan State University"
+    ],
+    "apa": "Whyte, K. P. (2018). Indigenous science fiction for the Anthropocene: Ancestral dystopias and fantasies of climate change crises. Environment and Planning E: Nature and Space, 1(1-2), 224-242. https://doi.org/10.1177/2514848618777621",
+    "number": 21,
+    "pdf_candidates": [
+      "https://journals.sagepub.com/doi/pdf/10.1177/2514848618777621"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Martinez-Alier, J. (2002). The Environmentalism of the Poor. Edward Elgar.",
+    "doi": "10.4337/9781843765486",
+    "theme": "justicia_ambiental",
+    "crossref": {
+      "title": "The Environmentalism of the Poor",
+      "container": null,
+      "publisher": "Edward Elgar Publishing",
+      "url": "https://www.elgaronline.com/view/9781840649093.xml",
+      "issued": 2002,
+      "pdf_links": []
+    },
+    "openalex": {},
+    "title_score": 0.646,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Martinez-Alier, J. (2002). The Environmentalism of the Poor. Edward Elgar. https://doi.org/10.4337/9781843765486",
+    "number": 22,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Temper, L., Del Bene, D., & Martinez-Alier, J. (2015). Mapping the frontiers and front lines of global environmental justice. Journal of Political Ecology, 22(1), 255-278.",
+    "doi": "10.2458/v22i1.21108",
+    "theme": "justicia_ambiental",
+    "crossref": {
+      "title": "Mapping the frontiers and front lines of global environmental justice: the EJAtlas",
+      "container": "Journal of Political Ecology",
+      "publisher": "University of Arizona",
+      "url": "http://journals.librarypublishing.arizona.edu/jpe/article/id/1932/",
+      "issued": 2015,
+      "pdf_links": [
+        "https://journals.uair.arizona.edu/index.php/JPE/article/viewFile/21108/20696"
+      ]
+    },
+    "openalex": {
+      "title": "Mapping the frontiers and front lines of global environmental justice: the EJAtlas",
+      "year": 2015,
+      "landing": "https://doi.org/10.2458/v22i1.21108",
+      "pdf": "http://journals.librarypublishing.arizona.edu/jpe/article/id/1932/download/pdf/",
+      "is_oa": true,
+      "institutions": [
+        "Universitat Autònoma de Barcelona"
+      ]
+    },
+    "title_score": 0.632,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Temper, L., Del Bene, D., & Martinez-Alier, J. (2015). Mapping the frontiers and front lines of global environmental justice. Journal of Political Ecology, 22(1), 255-278. https://doi.org/10.2458/v22i1.21108",
+    "number": 23,
+    "pdf_candidates": [
+      "http://journals.librarypublishing.arizona.edu/jpe/article/id/1932/download/pdf/",
+      "https://journals.uair.arizona.edu/index.php/JPE/article/viewFile/21108/20696"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "IPCC. (2022). Climate Change 2022: Impacts, Adaptation and Vulnerability. Cambridge University Press.",
+    "doi": "10.1017/9781009325844",
+    "theme": "clima",
+    "crossref": {
+      "title": "Climate Change 2022 – Impacts, Adaptation and Vulnerability",
+      "container": null,
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/identifier/9781009325844/type/book",
+      "issued": 2023,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Climate Change 2022 – Impacts, Adaptation and Vulnerability",
+      "year": 2023,
+      "landing": "https://doi.org/10.1017/9781009325844",
+      "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ED03547F55DC52E331FE751F53C8709F/stamped-9781009325837pre1_i-ii.pdf/frontmatter.pdf",
+      "is_oa": true,
+      "institutions": []
+    },
+    "title_score": 0.752,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "IPCC. (2022). Climate Change 2022: Impacts, Adaptation and Vulnerability. Cambridge University Press. https://doi.org/10.1017/9781009325844",
+    "number": 24,
+    "pdf_candidates": [
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ED03547F55DC52E331FE751F53C8709F/stamped-9781009325837pre1_i-ii.pdf/frontmatter.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\24_climate_change_2022_impacts_adaptation_and_vulnerability.pdf"
+  },
+  {
+    "fallback_reference": "Carroll, S. R., et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal, 19(1), 43.",
+    "doi": "10.5334/dsj-2020-043",
+    "theme": "soberania_datos",
+    "crossref": {
+      "title": "The CARE Principles for Indigenous Data Governance",
+      "container": "Data Science Journal",
+      "publisher": "Ubiquity Press, Ltd.",
+      "url": "http://datascience.codata.org/articles/10.5334/dsj-2020-043/",
+      "issued": 2020,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "The CARE Principles for Indigenous Data Governance",
+      "year": 2020,
+      "landing": "https://doi.org/10.5334/dsj-2020-043",
+      "pdf": "http://datascience.codata.org/articles/10.5334/dsj-2020-043/galley/1010/download/",
+      "is_oa": true,
+      "institutions": [
+        "Australian National University",
+        "Colegio de Postgraduados",
+        "Laurentian University",
+        "New York University",
+        "North-West University",
+        "Rensselaer Polytechnic Institute",
+        "University of Arizona",
+        "University of California, Los Angeles",
+        "University of Waikato",
+        "University of the Western Cape"
+      ]
+    },
+    "title_score": 0.658,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Australian National University",
+      "New York University",
+      "University of Arizona",
+      "University of California, Los Angeles"
+    ],
+    "apa": "Carroll, S. R., et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal, 19(1), 43. https://doi.org/10.5334/dsj-2020-043",
+    "number": 25,
+    "pdf_candidates": [
+      "http://datascience.codata.org/articles/10.5334/dsj-2020-043/galley/1010/download/"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Kukutai, T., & Taylor, J. (Eds.). (2016). Indigenous Data Sovereignty: Toward an Agenda. ANU Press.",
+    "doi": "10.22459/CAEPR38.11.2016",
+    "theme": "soberania_datos",
+    "crossref": {
+      "title": "Indigenous Data Sovereignty",
+      "container": null,
+      "publisher": "ANU Press",
+      "url": "http://press.anu.edu.au/publications/series/centre-aboriginal-economic-policy-research-caepr/indigenous-data-sovereignty",
+      "issued": 2016,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Indigenous Data Sovereignty",
+      "year": 2016,
+      "landing": "https://doi.org/10.22459/caepr38.11.2016",
+      "pdf": "https://press-files.anu.edu.au/downloads/press/n2140/pdf/book.pdf",
+      "is_oa": true,
+      "institutions": [
+        "Aboriginal Affairs Northern Dev Canada",
+        "Australian National University",
+        "University of Arizona"
+      ]
+    },
+    "title_score": 0.495,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Australian National University",
+      "University of Arizona"
+    ],
+    "apa": "Kukutai, T., & Taylor, J. (Eds.). (2016). Indigenous Data Sovereignty: Toward an Agenda. ANU Press. https://doi.org/10.22459/CAEPR38.11.2016",
+    "number": 26,
+    "pdf_candidates": [
+      "https://press-files.anu.edu.au/downloads/press/n2140/pdf/book.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\26_indigenous_data_sovereignty.pdf"
+  },
+  {
+    "fallback_reference": "Walter, M., & Suina, M. (2019). Indigenous data, indigenous methodologies and indigenous data sovereignty. International Journal of Social Research Methodology, 22(3), 233-243.",
+    "doi": "10.1080/13645579.2018.1531228",
+    "theme": "soberania_datos",
+    "crossref": {
+      "title": "Indigenous data, indigenous methodologies and indigenous data sovereignty",
+      "container": "International Journal of Social Research Methodology",
+      "publisher": "Informa UK Limited",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/13645579.2018.1531228",
+      "issued": 2018,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Indigenous data, indigenous methodologies and indigenous data sovereignty",
+      "year": 2018,
+      "landing": "https://doi.org/10.1080/13645579.2018.1531228",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": [
+        "Albuquerque Area Indian Health Board",
+        "Indian Health Board",
+        "University of Tasmania"
+      ]
+    },
+    "title_score": 0.621,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Walter, M., & Suina, M. (2019). Indigenous data, indigenous methodologies and indigenous data sovereignty. International Journal of Social Research Methodology, 22(3), 233-243. https://doi.org/10.1080/13645579.2018.1531228",
+    "number": 27,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Rainie, S. C., et al. (2019). Issues in open data: Indigenous data sovereignty. In T. Davies et al. (Eds.), The State of Open Data.",
+    "doi": "10.47622/9781928331957",
+    "theme": "soberania_datos",
+    "crossref": {
+      "title": "The State of Open Data",
+      "container": null,
+      "publisher": "African Minds",
+      "url": "https://www.africanminds.co.za/state-of-open-data/",
+      "issued": 2019,
+      "pdf_links": [
+        "https://books.africanminds.co.za/10.47622/9781928331957.pdf",
+        "https://books.africanminds.co.za/10.47622/9781928331957.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "The State of Open Data",
+      "year": 2019,
+      "landing": "https://doi.org/10.47622/9781928331957",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": []
+    },
+    "title_score": 0.324,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Rainie, S. C., et al. (2019). Issues in open data: Indigenous data sovereignty. In T. Davies et al. (Eds.), The State of Open Data. https://doi.org/10.47622/9781928331957",
+    "number": 28,
+    "pdf_candidates": [
+      "https://books.africanminds.co.za/10.47622/9781928331957.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\28_the_state_of_open_data.pdf"
+  },
+  {
+    "fallback_reference": "Tsosie, K. S., et al. (2021). Indigenous data sovereignties and data sharing in biological anthropology. American Journal of Physical Anthropology, 174(2), 183-186.",
+    "doi": "10.1002/ajpa.24120",
+    "theme": "soberania_datos",
+    "crossref": {
+      "title": "A functional analysis of Carabelli trait in Australian aboriginal dentition",
+      "container": "American Journal of Physical Anthropology",
+      "publisher": "Wiley",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajpa.24120",
+      "issued": 2020,
+      "pdf_links": [
+        "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fajpa.24120",
+        "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ajpa.24120",
+        "https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/ajpa.24120"
+      ]
+    },
+    "openalex": {
+      "title": "A functional analysis of Carabelli trait in Australian aboriginal dentition",
+      "year": 2020,
+      "landing": "https://doi.org/10.1002/ajpa.24120",
+      "pdf": "https://research.monash.edu/files/540606991/316313761_oa.pdf",
+      "is_oa": true,
+      "institutions": [
+        "Discovery Institute",
+        "La Trobe University",
+        "Monash University",
+        "The University of Adelaide",
+        "University of New England"
+      ]
+    },
+    "title_score": 0.257,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Tsosie, K. S., et al. (2021). Indigenous data sovereignties and data sharing in biological anthropology. American Journal of Physical Anthropology, 174(2), 183-186. https://doi.org/10.1002/ajpa.24120",
+    "number": 29,
+    "pdf_candidates": [
+      "https://research.monash.edu/files/540606991/316313761_oa.pdf",
+      "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fajpa.24120",
+      "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ajpa.24120",
+      "https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/ajpa.24120"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Burrell, J. (2016). How the machine 'thinks': Understanding opacity in machine learning algorithms. Big Data & Society, 3(1), 1-12.",
+    "doi": "10.1177/2053951715622512",
+    "theme": "ia_opacidad",
+    "crossref": {
+      "title": "How the machine ‘thinks’: Understanding opacity in machine learning algorithms",
+      "container": "Big Data &amp; Society",
+      "publisher": "SAGE Publications",
+      "url": "https://journals.sagepub.com/doi/10.1177/2053951715622512",
+      "issued": 2016,
+      "pdf_links": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/2053951715622512"
+      ]
+    },
+    "openalex": {
+      "title": "How the machine ‘thinks’: Understanding opacity in machine learning algorithms",
+      "year": 2016,
+      "landing": "https://doi.org/10.1177/2053951715622512",
+      "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/2053951715622512",
+      "is_oa": true,
+      "institutions": [
+        "University of California, Berkeley"
+      ]
+    },
+    "title_score": 0.785,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "University of California, Berkeley"
+    ],
+    "apa": "Burrell, J. (2016). How the machine 'thinks': Understanding opacity in machine learning algorithms. Big Data & Society, 3(1), 1-12. https://doi.org/10.1177/2053951715622512",
+    "number": 30,
+    "pdf_candidates": [
+      "https://journals.sagepub.com/doi/pdf/10.1177/2053951715622512"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521, 436-444.",
+    "doi": "10.1038/nature14539",
+    "theme": "ia_tecnica",
+    "crossref": {
+      "title": "Deep learning",
+      "container": "Nature",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://www.nature.com/articles/nature14539",
+      "issued": 2015,
+      "pdf_links": [
+        "http://www.nature.com/articles/nature14539.pdf",
+        "http://www.nature.com/articles/nature14539.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "Deep learning",
+      "year": 2015,
+      "landing": "https://doi.org/10.1038/nature14539",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": [
+        "Google (United States)",
+        "Meta (United States)",
+        "New York University",
+        "Sanford Broadway Medical Center",
+        "University of New Brunswick",
+        "University of Toronto",
+        "Université de Montréal",
+        "Université du Québec à Montréal"
+      ]
+    },
+    "title_score": 0.342,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "New York University",
+      "University of Toronto"
+    ],
+    "apa": "LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521, 436-444. https://doi.org/10.1038/nature14539",
+    "number": 31,
+    "pdf_candidates": [
+      "http://www.nature.com/articles/nature14539.pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks.",
+    "doi": "10.48550/arXiv.2005.11401",
+    "theme": "rag",
+    "crossref": {
+      "title": null,
+      "container": null,
+      "publisher": null,
+      "url": null,
+      "issued": null,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Affordance-Compiled Intelligence: Observable-Only Cognitive Impedance Matching for No-Meta LLM-Integrated Systems",
+      "year": 2020,
+      "landing": "http://arxiv.org/abs/2005.11401",
+      "pdf": "https://arxiv.org/pdf/2005.11401",
+      "is_oa": true,
+      "institutions": [
+        "Meta (Israel)"
+      ]
+    },
+    "title_score": 0.318,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. https://doi.org/10.48550/arXiv.2005.11401",
+    "number": 32,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/2005.11401"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\32_affordance_compiled_intelligence_observable_only_cognitive_impedance_matching_for_no_meta_llm_integr.pdf"
+  },
+  {
+    "fallback_reference": "Brown, T. B., et al. (2020). Language models are few-shot learners.",
+    "doi": "10.48550/arXiv.2005.14165",
+    "theme": "llm",
+    "crossref": {
+      "title": null,
+      "container": null,
+      "publisher": null,
+      "url": null,
+      "issued": null,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Language Models are Few-Shot Learners",
+      "year": 2020,
+      "landing": "http://arxiv.org/abs/2005.14165",
+      "pdf": "https://arxiv.org/pdf/2005.14165",
+      "is_oa": true,
+      "institutions": []
+    },
+    "title_score": 0.779,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Brown, T. B., et al. (2020). Language models are few-shot learners. https://doi.org/10.48550/arXiv.2005.14165",
+    "number": 33,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/2005.14165"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\33_language_models_are_few_shot_learners.pdf"
+  },
+  {
+    "fallback_reference": "Bommasani, R., et al. (2021). On the opportunities and risks of foundation models.",
+    "doi": "10.48550/arXiv.2108.07258",
+    "theme": "llm",
+    "crossref": {
+      "title": null,
+      "container": null,
+      "publisher": null,
+      "url": null,
+      "issued": null,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "On the Opportunities and Risks of Foundation Models",
+      "year": 2021,
+      "landing": "http://arxiv.org/abs/2108.07258",
+      "pdf": "https://arxiv.org/pdf/2108.07258",
+      "is_oa": true,
+      "institutions": []
+    },
+    "title_score": 0.816,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Bommasani, R., et al. (2021). On the opportunities and risks of foundation models. https://doi.org/10.48550/arXiv.2108.07258",
+    "number": 34,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/2108.07258"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\34_on_the_opportunities_and_risks_of_foundation_models.pdf"
+  },
+  {
+    "fallback_reference": "Bender, E. M., et al. (2021). On the dangers of stochastic parrots: Can language models be too big? FAccT.",
+    "doi": "10.1145/3442188.3445922",
+    "theme": "llm_etica",
+    "crossref": {
+      "title": "On the Dangers of Stochastic Parrots",
+      "container": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+      "publisher": "ACM",
+      "url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+      "issued": 2021,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "On the Dangers of Stochastic Parrots",
+      "year": 2021,
+      "landing": "https://doi.org/10.1145/3442188.3445922",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": [
+        "University of Washington"
+      ]
+    },
+    "title_score": 0.55,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "University of Washington"
+    ],
+    "apa": "Bender, E. M., et al. (2021). On the dangers of stochastic parrots: Can language models be too big? FAccT. https://doi.org/10.1145/3442188.3445922",
+    "number": 35,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Floridi, L., et al. (2018). AI4People: An ethical framework for a good AI society. Minds and Machines, 28, 689-707.",
+    "doi": "10.1007/s11023-018-9482-5",
+    "theme": "ia_etica",
+    "crossref": {
+      "title": "AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations",
+      "container": "Minds and Machines",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "http://link.springer.com/10.1007/s11023-018-9482-5",
+      "issued": 2018,
+      "pdf_links": [
+        "http://link.springer.com/content/pdf/10.1007/s11023-018-9482-5.pdf",
+        "http://link.springer.com/content/pdf/10.1007/s11023-018-9482-5.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations",
+      "year": 2018,
+      "landing": "https://doi.org/10.1007/s11023-018-9482-5",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s11023-018-9482-5.pdf",
+      "is_oa": true,
+      "institutions": [
+        "Agence Nationale de la Recherche",
+        "Bocconi University",
+        "Catholic University of America",
+        "Delft University of Technology",
+        "Department of Medical Sciences",
+        "Digital Europe",
+        "ETH Zurich",
+        "Europe Hospitals",
+        "Innovative Cryogenic Engineering (United Kingdom)",
+        "Institut Systèmes Intelligents et de Robotique",
+        "KU Leuven",
+        "OFM Research (United States)",
+        "Science Oxford",
+        "Technical University of Munich",
+        "The Alan Turing Institute",
+        "Umeå University",
+        "University of Edinburgh",
+        "University of Oxford",
+        "University of Padua",
+        "University of Turin"
+      ]
+    },
+    "title_score": 0.641,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "ETH Zurich",
+      "Science Oxford",
+      "University of Edinburgh",
+      "University of Oxford"
+    ],
+    "apa": "Floridi, L., et al. (2018). AI4People: An ethical framework for a good AI society. Minds and Machines, 28, 689-707. https://doi.org/10.1007/s11023-018-9482-5",
+    "number": 36,
+    "pdf_candidates": [
+      "https://link.springer.com/content/pdf/10.1007/s11023-018-9482-5.pdf",
+      "http://link.springer.com/content/pdf/10.1007/s11023-018-9482-5.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\36_ai4people_an_ethical_framework_for_a_good_ai_society_opportunities_risks_principles_and_recommendati.pdf"
+  },
+  {
+    "fallback_reference": "Jobin, A., Ienca, M., & Vayena, E. (2019). The global landscape of AI ethics guidelines. Nature Machine Intelligence, 1, 389-399.",
+    "doi": "10.1038/s42256-019-0088-2",
+    "theme": "ia_etica",
+    "crossref": {
+      "title": "The global landscape of AI ethics guidelines",
+      "container": "Nature Machine Intelligence",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://www.nature.com/articles/s42256-019-0088-2",
+      "issued": 2019,
+      "pdf_links": [
+        "https://www.nature.com/articles/s42256-019-0088-2.pdf",
+        "https://www.nature.com/articles/s42256-019-0088-2.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "The global landscape of AI ethics guidelines",
+      "year": 2019,
+      "landing": "https://doi.org/10.1038/s42256-019-0088-2",
+      "pdf": "https://arxiv.org/pdf/1906.11668",
+      "is_oa": true,
+      "institutions": [
+        "ETH Zurich"
+      ]
+    },
+    "title_score": 0.564,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "ETH Zurich"
+    ],
+    "apa": "Jobin, A., Ienca, M., & Vayena, E. (2019). The global landscape of AI ethics guidelines. Nature Machine Intelligence, 1, 389-399. https://doi.org/10.1038/s42256-019-0088-2",
+    "number": 37,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/1906.11668",
+      "https://www.nature.com/articles/s42256-019-0088-2.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\37_the_global_landscape_of_ai_ethics_guidelines.pdf"
+  },
+  {
+    "fallback_reference": "Mittelstadt, B. (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence, 1, 501-507.",
+    "doi": "10.1038/s42256-019-0114-4",
+    "theme": "ia_etica",
+    "crossref": {
+      "title": "Principles alone cannot guarantee ethical AI",
+      "container": "Nature Machine Intelligence",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://www.nature.com/articles/s42256-019-0114-4",
+      "issued": 2019,
+      "pdf_links": [
+        "https://www.nature.com/articles/s42256-019-0114-4.pdf",
+        "https://www.nature.com/articles/s42256-019-0114-4.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "Principles alone cannot guarantee ethical AI",
+      "year": 2019,
+      "landing": "https://doi.org/10.1038/s42256-019-0114-4",
+      "pdf": "https://arxiv.org/pdf/1906.06668",
+      "is_oa": true,
+      "institutions": [
+        "The Alan Turing Institute",
+        "Turing Institute",
+        "University of Oxford"
+      ]
+    },
+    "title_score": 0.607,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "University of Oxford"
+    ],
+    "apa": "Mittelstadt, B. (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence, 1, 501-507. https://doi.org/10.1038/s42256-019-0114-4",
+    "number": 38,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/1906.06668",
+      "https://www.nature.com/articles/s42256-019-0114-4.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\38_principles_alone_cannot_guarantee_ethical_ai.pdf"
+  },
+  {
+    "fallback_reference": "Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nature Machine Intelligence, 1, 206-215.",
+    "doi": "10.1038/s42256-019-0048-x",
+    "theme": "ia_etica",
+    "crossref": {
+      "title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
+      "container": "Nature Machine Intelligence",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://www.nature.com/articles/s42256-019-0048-x",
+      "issued": 2019,
+      "pdf_links": [
+        "https://www.nature.com/articles/s42256-019-0048-x.pdf",
+        "https://www.nature.com/articles/s42256-019-0048-x.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
+      "year": 2019,
+      "landing": "https://doi.org/10.1038/s42256-019-0048-x",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": [
+        "Duke University"
+      ]
+    },
+    "title_score": 0.815,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Duke University"
+    ],
+    "apa": "Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nature Machine Intelligence, 1, 206-215. https://doi.org/10.1038/s42256-019-0048-x",
+    "number": 39,
+    "pdf_candidates": [
+      "https://www.nature.com/articles/s42256-019-0048-x.pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Mehrabi, N., et al. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35.",
+    "doi": "10.1145/3457607",
+    "theme": "ia_sesgo",
+    "crossref": {
+      "title": "A Survey on Bias and Fairness in Machine Learning",
+      "container": "ACM Computing Surveys",
+      "publisher": "Association for Computing Machinery (ACM)",
+      "url": "https://dl.acm.org/doi/10.1145/3457607",
+      "issued": 2021,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "A Survey on Bias and Fairness in Machine Learning",
+      "year": 2021,
+      "landing": "https://doi.org/10.1145/3457607",
+      "pdf": "https://arxiv.org/pdf/1908.09635",
+      "is_oa": true,
+      "institutions": [
+        "Integrated Systems Incorporation (United States)"
+      ]
+    },
+    "title_score": 0.649,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Mehrabi, N., et al. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35. https://doi.org/10.1145/3457607",
+    "number": 40,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/1908.09635"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\40_a_survey_on_bias_and_fairness_in_machine_learning.pdf"
+  },
+  {
+    "fallback_reference": "Selbst, A. D., et al. (2019). Fairness and abstraction in sociotechnical systems. FAccT.",
+    "doi": "10.1145/3287560.3287598",
+    "theme": "ia_sesgo",
+    "crossref": {
+      "title": "Fairness and Abstraction in Sociotechnical Systems",
+      "container": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+      "publisher": "ACM",
+      "url": "https://dl.acm.org/doi/10.1145/3287560.3287598",
+      "issued": 2019,
+      "pdf_links": [
+        "https://dl.acm.org/doi/pdf/10.1145/3287560.3287598"
+      ]
+    },
+    "openalex": {
+      "title": "Fairness and Abstraction in Sociotechnical Systems",
+      "year": 2019,
+      "landing": "https://doi.org/10.1145/3287560.3287598",
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3287560.3287598",
+      "is_oa": true,
+      "institutions": [
+        "Data & Society Research Institute",
+        "Haverford College",
+        "Microsoft (United States)",
+        "Princeton University",
+        "University of Utah"
+      ]
+    },
+    "title_score": 0.781,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Princeton University"
+    ],
+    "apa": "Selbst, A. D., et al. (2019). Fairness and abstraction in sociotechnical systems. FAccT. https://doi.org/10.1145/3287560.3287598",
+    "number": 41,
+    "pdf_candidates": [
+      "https://dl.acm.org/doi/pdf/10.1145/3287560.3287598"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Gebru, T., et al. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86-92.",
+    "doi": "10.1145/3458723",
+    "theme": "ia_datos",
+    "crossref": {
+      "title": "Datasheets for datasets",
+      "container": "Communications of the ACM",
+      "publisher": "Association for Computing Machinery (ACM)",
+      "url": "https://dl.acm.org/doi/10.1145/3458723",
+      "issued": 2021,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Datasheets for datasets",
+      "year": 2021,
+      "landing": "https://doi.org/10.1145/3458723",
+      "pdf": "https://arxiv.org/pdf/1803.09010",
+      "is_oa": true,
+      "institutions": [
+        "Annenberg Foundation",
+        "Cornell University",
+        "Microsoft (United States)",
+        "Microsoft Research New York City (United States)",
+        "Palo Alto Institute",
+        "University of Maryland, College Park",
+        "University of Washington"
+      ]
+    },
+    "title_score": 0.447,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Cornell University",
+      "University of Washington"
+    ],
+    "apa": "Gebru, T., et al. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86-92. https://doi.org/10.1145/3458723",
+    "number": 42,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/1803.09010"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\42_datasheets_for_datasets.pdf"
+  },
+  {
+    "fallback_reference": "Mitchell, M., et al. (2019). Model Cards for Model Reporting. FAccT.",
+    "doi": "10.1145/3287560.3287596",
+    "theme": "ia_gobernanza",
+    "crossref": {
+      "title": "Model Cards for Model Reporting",
+      "container": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+      "publisher": "ACM",
+      "url": "https://dl.acm.org/doi/10.1145/3287560.3287596",
+      "issued": 2019,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Model Cards for Model Reporting",
+      "year": 2019,
+      "landing": "https://doi.org/10.1145/3287560.3287596",
+      "pdf": "https://arxiv.org/pdf/1810.03993",
+      "is_oa": true,
+      "institutions": []
+    },
+    "title_score": 0.689,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Mitchell, M., et al. (2019). Model Cards for Model Reporting. FAccT. https://doi.org/10.1145/3287560.3287596",
+    "number": 43,
+    "pdf_candidates": [
+      "https://arxiv.org/pdf/1810.03993"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\43_model_cards_for_model_reporting.pdf"
+  },
+  {
+    "fallback_reference": "Raji, I. D., et al. (2020). Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing. FAccT.",
+    "doi": "10.1145/3351095.3372873",
+    "theme": "ia_gobernanza",
+    "crossref": {
+      "title": "Closing the AI accountability gap",
+      "container": "Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency",
+      "publisher": "ACM",
+      "url": "https://dl.acm.org/doi/10.1145/3351095.3372873",
+      "issued": 2020,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Closing the AI accountability gap",
+      "year": 2020,
+      "landing": "https://doi.org/10.1145/3351095.3372873",
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3351095.3372873",
+      "is_oa": true,
+      "institutions": [
+        "Google (United States)",
+        "Partners In Health"
+      ]
+    },
+    "title_score": 0.415,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Raji, I. D., et al. (2020). Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing. FAccT. https://doi.org/10.1145/3351095.3372873",
+    "number": 44,
+    "pdf_candidates": [
+      "https://dl.acm.org/doi/pdf/10.1145/3351095.3372873"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Wachter, S., Mittelstadt, B., & Russell, C. (2017). Counterfactual explanations without opening the black box. SSRN.",
+    "doi": "10.2139/ssrn.3063289",
+    "theme": "ia_gobernanza",
+    "crossref": {
+      "title": "Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR",
+      "container": "SSRN Electronic Journal",
+      "publisher": "Elsevier BV",
+      "url": "https://www.ssrn.com/abstract=3063289",
+      "issued": 2017,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR",
+      "year": 2017,
+      "landing": "https://doi.org/10.2139/ssrn.3063289",
+      "pdf": null,
+      "is_oa": true,
+      "institutions": [
+        "Science Oxford",
+        "University of Oxford"
+      ]
+    },
+    "title_score": 0.639,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Science Oxford",
+      "University of Oxford"
+    ],
+    "apa": "Wachter, S., Mittelstadt, B., & Russell, C. (2017). Counterfactual explanations without opening the black box. SSRN. https://doi.org/10.2139/ssrn.3063289",
+    "number": 45,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Zwitter, A., & Gstrein, O. J. (2020). Big data, privacy and COVID-19. Journal of International Humanitarian Action, 5, 4.",
+    "doi": "10.1186/s41018-020-00072-6",
+    "theme": "datos_privacidad",
+    "crossref": {
+      "title": "Big data, privacy and COVID-19 – learning from humanitarian expertise in data protection",
+      "container": "Journal of International Humanitarian Action",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://jhumanitarianaction.springeropen.com/articles/10.1186/s41018-020-00072-6",
+      "issued": 2020,
+      "pdf_links": [
+        "https://link.springer.com/content/pdf/10.1186/s41018-020-00072-6.pdf",
+        "https://link.springer.com/content/pdf/10.1186/s41018-020-00072-6.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "Big data, privacy and COVID-19 – learning from humanitarian expertise in data protection",
+      "year": 2020,
+      "landing": "https://doi.org/10.1186/s41018-020-00072-6",
+      "pdf": "https://jhumanitarianaction.springeropen.com/counter/pdf/10.1186/s41018-020-00072-6",
+      "is_oa": true,
+      "institutions": [
+        "Fryske Akademy",
+        "University of Groningen"
+      ]
+    },
+    "title_score": 0.589,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Zwitter, A., & Gstrein, O. J. (2020). Big data, privacy and COVID-19. Journal of International Humanitarian Action, 5, 4. https://doi.org/10.1186/s41018-020-00072-6",
+    "number": 46,
+    "pdf_candidates": [
+      "https://jhumanitarianaction.springeropen.com/counter/pdf/10.1186/s41018-020-00072-6",
+      "https://link.springer.com/content/pdf/10.1186/s41018-020-00072-6.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\46_big_data_privacy_and_covid_19_learning_from_humanitarian_expertise_in_data_protection.pdf"
+  },
+  {
+    "fallback_reference": "Xu, X., et al. (2021). Artificial intelligence: A powerful paradigm for scientific research. The Innovation, 2(4), 100179.",
+    "doi": "10.1016/j.xinn.2021.100179",
+    "theme": "ia_tecnica",
+    "crossref": {
+      "title": "Artificial intelligence: A powerful paradigm for scientific research",
+      "container": "The Innovation",
+      "publisher": "Elsevier BV",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2666675821001041",
+      "issued": 2021,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Artificial intelligence: A powerful paradigm for scientific research",
+      "year": 2021,
+      "landing": "https://doi.org/10.1016/j.xinn.2021.100179",
+      "pdf": "http://www.cell.com/article/S2666675821001041/pdf",
+      "is_oa": true,
+      "institutions": [
+        "Aberystwyth University",
+        "Academy of Mathematics and Systems Science",
+        "Aerospace Information Research Institute",
+        "Beijing Botanical Garden",
+        "Bomet University",
+        "Chinese Academy of Sciences",
+        "Chongqing Institute of Green and Intelligent Technology",
+        "Cipher Gene (China)",
+        "Dalian Polytechnic University",
+        "Fudan University",
+        "Fujian Institute of Research on the Structure of Matter",
+        "Georgia State University",
+        "Hong Kong Baptist University",
+        "Institute of Coal Chemistry",
+        "Institute of Computing Technology",
+        "Institute of Genetics and Developmental Biology",
+        "Institute of High Energy Physics",
+        "Institute of Physics",
+        "Institute of Software",
+        "Institute of Soil Science",
+        "Michigan State University",
+        "National Center for Nanoscience and Technology",
+        "National University of Singapore",
+        "Obstetrics and Gynecology Hospital of Fudan University",
+        "Peking University",
+        "Peking University Third Hospital",
+        "Radboud University Nijmegen",
+        "Second Affiliated Hospital of Zhejiang University",
+        "Shanghai Astronomical Observatory",
+        "Shanghai Institute of Nutrition and Health",
+        "Shenzhen Institutes of Advanced Technology",
+        "Shihezi University",
+        "Songshan Lake Materials Laboratory",
+        "South China Botanical Garden",
+        "Sun Yat-sen University",
+        "Suzhou Institute of Nano-tech and Nano-bionics",
+        "The First Affiliated Hospital, Sun Yat-sen University",
+        "University of Chinese Academy of Sciences",
+        "University of Helsinki",
+        "Washington University in St. Louis",
+        "Zhejiang Lab",
+        "Zhejiang Provincial People's Hospital",
+        "Zhejiang University",
+        "Zhongshan Hospital"
+      ]
+    },
+    "title_score": 0.761,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Michigan State University",
+      "University of Helsinki"
+    ],
+    "apa": "Xu, X., et al. (2021). Artificial intelligence: A powerful paradigm for scientific research. The Innovation, 2(4), 100179. https://doi.org/10.1016/j.xinn.2021.100179",
+    "number": 47,
+    "pdf_candidates": [
+      "http://www.cell.com/article/S2666675821001041/pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Crawford, K., & Calo, R. (2016). There is a blind spot in AI research. Nature, 538, 311-313.",
+    "doi": "10.1038/538311a",
+    "theme": "ia_social",
+    "crossref": {
+      "title": "There is a blind spot in AI research",
+      "container": "Nature",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://www.nature.com/articles/538311a",
+      "issued": 2016,
+      "pdf_links": [
+        "https://www.nature.com/articles/538311a.pdf",
+        "https://www.nature.com/articles/538311a.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "There is a blind spot in AI research",
+      "year": 2016,
+      "landing": "https://doi.org/10.1038/538311a",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Massachusetts Institute of Technology",
+        "Microsoft (United States)",
+        "University of Washington"
+      ]
+    },
+    "title_score": 0.632,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Massachusetts Institute of Technology",
+      "University of Washington"
+    ],
+    "apa": "Crawford, K., & Calo, R. (2016). There is a blind spot in AI research. Nature, 538, 311-313. https://doi.org/10.1038/538311a",
+    "number": 48,
+    "pdf_candidates": [
+      "https://www.nature.com/articles/538311a.pdf"
+    ],
+    "downloaded_pdf": null
+  },
+  {
+    "fallback_reference": "Zou, J., & Schiebinger, L. (2018). AI can be sexist and racist - it is time to make it fair. Nature, 559, 324-326.",
+    "doi": "10.1038/d41586-018-05707-8",
+    "theme": "ia_sesgo",
+    "crossref": {
+      "title": "AI can be sexist and racist — it’s time to make it fair",
+      "container": "Nature",
+      "publisher": "Springer Science and Business Media LLC",
+      "url": "https://www.nature.com/articles/d41586-018-05707-8",
+      "issued": 2018,
+      "pdf_links": [
+        "https://www.nature.com/articles/d41586-018-05707-8.pdf",
+        "https://www.nature.com/articles/d41586-018-05707-8.pdf"
+      ]
+    },
+    "openalex": {
+      "title": "AI can be sexist and racist — it’s time to make it fair",
+      "year": 2018,
+      "landing": "https://doi.org/10.1038/d41586-018-05707-8",
+      "pdf": "https://www.nature.com/magazine-assets/d41586-018-05707-8/d41586-018-05707-8.pdf",
+      "is_oa": true,
+      "institutions": [
+        "Health Innovations (United States)",
+        "Stanford University"
+      ]
+    },
+    "title_score": 0.702,
+    "valid": true,
+    "arwu_signal_institutions": [
+      "Stanford University"
+    ],
+    "apa": "Zou, J., & Schiebinger, L. (2018). AI can be sexist and racist - it is time to make it fair. Nature, 559, 324-326. https://doi.org/10.1038/d41586-018-05707-8",
+    "number": 49,
+    "pdf_candidates": [
+      "https://www.nature.com/magazine-assets/d41586-018-05707-8/d41586-018-05707-8.pdf",
+      "https://www.nature.com/articles/d41586-018-05707-8.pdf"
+    ],
+    "downloaded_pdf": "C:\\Users\\daw\\Documents\\Article IA CPLI\\bibliografia_50_doi_curada\\pdfs_disponibles\\49_ai_can_be_sexist_and_racist_it_s_time_to_make_it_fair.pdf"
+  },
+  {
+    "fallback_reference": "Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press.",
+    "doi": "10.1017/CBO9780511807763",
+    "theme": "gobernanza",
+    "crossref": {
+      "title": "Governing the Commons",
+      "container": null,
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/product/identifier/9780511807763/type/book",
+      "issued": 1990,
+      "pdf_links": []
+    },
+    "openalex": {
+      "title": "Governing the Commons",
+      "year": 1990,
+      "landing": "https://doi.org/10.1017/cbo9780511807763",
+      "pdf": null,
+      "is_oa": false,
+      "institutions": [
+        "Indiana University"
+      ]
+    },
+    "title_score": 0.311,
+    "valid": true,
+    "arwu_signal_institutions": [],
+    "apa": "Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press. https://doi.org/10.1017/CBO9780511807763",
+    "number": 50,
+    "pdf_candidates": [],
+    "downloaded_pdf": null
+  }
+]

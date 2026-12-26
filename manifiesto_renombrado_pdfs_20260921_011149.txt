@@ -1,0 +1,248 @@
+Manifiesto de renombrado de PDFs por referencia bibliografica
+Fecha/hora: 2026-09-21T01:11:49
+Carpeta: C:\Users\daw\Documents\Article IA CPLI\pdfs_disponibles
+
+01
+ANTES: 01.pdf
+DESPUES: 01 - Arnstein, S. R. (1969). A ladder of citizen participation. Journal of the American Institute of Planners, 35(4), 216-224. doi_10.1080 01944366908977225.pdf
+REFERENCIA: Arnstein, S. R. (1969). A ladder of citizen participation. Journal of the American Institute of Planners, 35(4), 216-224. https://doi.org/10.1080/01944366908977225
+
+02
+ANTES: 02.pdf
+DESPUES: 02 - Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101. doi_10.1191 1478088706qp063oa.pdf
+REFERENCIA: Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101. https://doi.org/10.1191/1478088706qp063oa
+
+03
+ANTES: 03.pdf
+DESPUES: 03 - Page, M. J., et al. (2021). The PRISMA 2020 statement an updated guideline for reporting systematic reviews. BMJ, 372, n71. doi_10.1136 bmj.n71.pdf
+REFERENCIA: Page, M. J., et al. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ, 372, n71. https://doi.org/10.1136/bmj.n71
+
+04
+ANTES: 04.pdf
+DESPUES: 04 - Moher, D., et al. (2009). Preferred reporting items for systematic reviews and meta-analyses the PRISMA statement. PLoS Medicine, 6(7), e1000097. doi_10.1371 journal.pmed.1000097.pdf
+REFERENCIA: Moher, D., et al. (2009). Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. PLoS Medicine, 6(7), e1000097. https://doi.org/10.1371/journal.pmed.1000097
+
+05
+ANTES: 05_scoping_studies_towards_a_methodological_framework.pdf
+DESPUES: 05 - Arksey, H., & O'Malley, L. (2005). Scoping studies towards a methodological framework. International Journal of Social Research Methodology, 8(1), 19-32. doi_10.1080 1364557032000119616.pdf
+REFERENCIA: Arksey, H., & O'Malley, L. (2005). Scoping studies: towards a methodological framework. International Journal of Social Research Methodology, 8(1), 19-32. https://doi.org/10.1080/1364557032000119616
+
+06
+ANTES: 06.pdf
+DESPUES: 06 - Fals Borda, O. (1987). The application of participatory action-research in Latin America. International Sociology, 2(4), 329-347. doi_10.1177 026858098700200401.pdf
+REFERENCIA: Fals Borda, O. (1987). The application of participatory action-research in Latin America. International Sociology, 2(4), 329-347. https://doi.org/10.1177/026858098700200401
+
+07
+ANTES: 07.pdf
+DESPUES: 07 - Mosse, D. (2004). Is good policy unimplementable Development and Change, 35(4), 639-671. doi_10.1111 j.0012-155X.2004.00374.x.pdf
+REFERENCIA: Mosse, D. (2004). Is good policy unimplementable? Development and Change, 35(4), 639-671. https://doi.org/10.1111/j.0012-155X.2004.00374.x
+
+08
+ANTES: 08.pdf
+DESPUES: 08 - Quijano, A. (2000). Coloniality of power and Eurocentrism in Latin America. International Sociology, 15(2), 215-232. doi_10.1177 0268580900015002005.pdf
+REFERENCIA: Quijano, A. (2000). Coloniality of power and Eurocentrism in Latin America. International Sociology, 15(2), 215-232. https://doi.org/10.1177/0268580900015002005
+
+09
+ANTES: 09.pdf
+DESPUES: 09 - Escobar, A. (2015). Degrowth, postdevelopment, and transitions a preliminary conversation. Sustainability Science, 10, 451-462. doi_10.1007 s11625-015-0297-5.pdf
+REFERENCIA: Escobar, A. (2015). Degrowth, postdevelopment, and transitions: a preliminary conversation. Sustainability Science, 10, 451-462. https://doi.org/10.1007/s11625-015-0297-5
+
+10
+ANTES: 10.pdf
+DESPUES: 10 - Tuhiwai Smith, L. (2021). Decolonizing Methodologies Research and Indigenous Peoples. Bloomsbury Academic. doi_10.5040 9781350225282.pdf
+REFERENCIA: Tuhiwai Smith, L. (2021). Decolonizing Methodologies: Research and Indigenous Peoples. Bloomsbury Academic. https://doi.org/10.5040/9781350225282
+
+11
+ANTES: 11.pdf
+DESPUES: 11 - Colchester, M. (2004). Conservation policy and indigenous peoples. Environmental Science & Policy, 7(3), 145-153. doi_10.1016 j.envsci.2004.02.004.pdf
+REFERENCIA: Colchester, M. (2004). Conservation policy and indigenous peoples. Environmental Science & Policy, 7(3), 145-153. https://doi.org/10.1016/j.envsci.2004.02.004
+
+12
+ANTES: 12.pdf
+DESPUES: 12 - Barelli, M. (2012). Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples. International Journal of Human Rights, 16(1), 1-24. doi_.pdf
+REFERENCIA: Barelli, M. (2012). Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples. International Journal of Human Rights, 16(1), 1-24. https://doi.org/10.1080/13642987.2011.597746
+
+13
+ANTES: 13.pdf
+DESPUES: 13 - Hanna, P., & Vanclay, F. (2013). Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent. Impact Assessment and Project Appraisal, 31(2), 146-157. doi_10.10.pdf
+REFERENCIA: Hanna, P., & Vanclay, F. (2013). Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent. Impact Assessment and Project Appraisal, 31(2), 146-157. https://doi.org/10.1080/14615517.2013.780373
+
+14
+ANTES: 14.pdf
+DESPUES: 14 - Owen, J. R., & Kemp, D. (2013). Social licence and mining A critical perspective. Resources Policy, 38(1), 29-35. doi_10.1016 j.resourpol.2012.06.016.pdf
+REFERENCIA: Owen, J. R., & Kemp, D. (2013). Social licence and mining: A critical perspective. Resources Policy, 38(1), 29-35. https://doi.org/10.1016/j.resourpol.2012.06.016
+
+15
+ANTES: 15.pdf
+DESPUES: 15 - Prno, J., & Slocombe, D. S. (2012). Exploring the origins of social license to operate in the mining sector. Resources Policy, 37(3), 346-357. doi_10.1016 j.resourpol.2012.04.002.pdf
+REFERENCIA: Prno, J., & Slocombe, D. S. (2012). Exploring the origins of social license to operate in the mining sector. Resources Policy, 37(3), 346-357. https://doi.org/10.1016/j.resourpol.2012.04.002
+
+16
+ANTES: 16.pdf
+DESPUES: 16 - Franks, D. M., et al. (2014). Conflict translates environmental and social risk into business costs. Proceedings of the National Academy of Sciences, 111(21), 7576-7581. doi_10.1073 pna.pdf
+REFERENCIA: Franks, D. M., et al. (2014). Conflict translates environmental and social risk into business costs. Proceedings of the National Academy of Sciences, 111(21), 7576-7581. https://doi.org/10.1073/pnas.1405135111
+
+17
+ANTES: 17.pdf
+DESPUES: 17 - Bebbington, A., et al. (2008). Contention and ambiguity Mining and the possibilities of development. Development and Change, 39(6), 887-914. doi_10.1111 j.1467-7660.2008.00517.x.pdf
+REFERENCIA: Bebbington, A., et al. (2008). Contention and ambiguity: Mining and the possibilities of development. Development and Change, 39(6), 887-914. https://doi.org/10.1111/j.1467-7660.2008.00517.x
+
+18
+ANTES: 18.pdf
+DESPUES: 18 - Urkidi, L. (2011). The defence of community in the anti-mining movement of Guatemala. Journal of Agrarian Change, 11(4), 556-580. doi_10.1111 j.1471-0366.2011.00326.x.pdf
+REFERENCIA: Urkidi, L. (2011). The defence of community in the anti-mining movement of Guatemala. Journal of Agrarian Change, 11(4), 556-580. https://doi.org/10.1111/j.1471-0366.2011.00326.x
+
+19
+ANTES: 19_perception_and_interpretation_of_climate_change_among_quechua_farmers_of_bolivia_indigenous_knowledg.pdf
+DESPUES: 19 - Boillat, S., & Berkes, F. (2013). Perception and interpretation of climate change among Quechua farmers of Bolivia. Ecology and Society, 18(4), 21. doi_10.5751 ES-05894-180421.pdf
+REFERENCIA: Boillat, S., & Berkes, F. (2013). Perception and interpretation of climate change among Quechua farmers of Bolivia. Ecology and Society, 18(4), 21. https://doi.org/10.5751/ES-05894-180421
+
+20
+ANTES: 20.pdf
+DESPUES: 20 - Ford, J. D., et al. (2016). Including indigenous knowledge and experience in IPCC assessment reports. Nature Climate Change, 6, 349-353. doi_10.1038 nclimate2954.pdf
+REFERENCIA: Ford, J. D., et al. (2016). Including indigenous knowledge and experience in IPCC assessment reports. Nature Climate Change, 6, 349-353. https://doi.org/10.1038/nclimate2954
+
+21
+ANTES: 21.pdf
+DESPUES: 21 - Whyte, K. P. (2018). Indigenous science fiction for the Anthropocene Ancestral dystopias and fantasies of climate change crises. Environment and Planning E Nature and Space, 1(1-2), 224.pdf
+REFERENCIA: Whyte, K. P. (2018). Indigenous science fiction for the Anthropocene: Ancestral dystopias and fantasies of climate change crises. Environment and Planning E: Nature and Space, 1(1-2), 224-242. https://doi.org/10.1177/2514848618777621
+
+23
+ANTES: 23.pdf
+DESPUES: 23 - Temper, L., Del Bene, D., & Martinez-Alier, J. (2015). Mapping the frontiers and front lines of global environmental justice. Journal of Political Ecology, 22(1), 255-278. doi_10.2458 v.pdf
+REFERENCIA: Temper, L., Del Bene, D., & Martinez-Alier, J. (2015). Mapping the frontiers and front lines of global environmental justice. Journal of Political Ecology, 22(1), 255-278. https://doi.org/10.2458/v22i1.21108
+
+24
+ANTES: 24_climate_change_2022_impacts_adaptation_and_vulnerability.pdf
+DESPUES: 24 - IPCC. (2022). Climate Change 2022 Impacts, Adaptation and Vulnerability. Cambridge University Press. doi_10.1017 9781009325844.pdf
+REFERENCIA: IPCC. (2022). Climate Change 2022: Impacts, Adaptation and Vulnerability. Cambridge University Press. https://doi.org/10.1017/9781009325844
+
+25
+ANTES: 25.pdf
+DESPUES: 25 - Carroll, S. R., et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal, 19(1), 43. doi_10.5334 dsj-2020-043.pdf
+REFERENCIA: Carroll, S. R., et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal, 19(1), 43. https://doi.org/10.5334/dsj-2020-043
+
+26
+ANTES: 26_indigenous_data_sovereignty.pdf
+DESPUES: 26 - Kukutai, T., & Taylor, J. (Eds.). (2016). Indigenous Data Sovereignty Toward an Agenda. ANU Press. doi_10.22459 CAEPR38.11.2016.pdf
+REFERENCIA: Kukutai, T., & Taylor, J. (Eds.). (2016). Indigenous Data Sovereignty: Toward an Agenda. ANU Press. https://doi.org/10.22459/CAEPR38.11.2016
+
+27
+ANTES: 27.pdf
+DESPUES: 27 - Walter, M., & Suina, M. (2019). Indigenous data, indigenous methodologies and indigenous data sovereignty. International Journal of Social Research Methodology, 22(3), 233-243. doi_10.1.pdf
+REFERENCIA: Walter, M., & Suina, M. (2019). Indigenous data, indigenous methodologies and indigenous data sovereignty. International Journal of Social Research Methodology, 22(3), 233-243. https://doi.org/10.1080/13645579.2018.1531228
+
+28
+ANTES: 28_the_state_of_open_data.pdf
+DESPUES: 28 - Rainie, S. C., et al. (2019). Issues in open data Indigenous data sovereignty. In T. Davies et al. (Eds.), The State of Open Data. doi_10.47622 9781928331957.pdf
+REFERENCIA: Rainie, S. C., et al. (2019). Issues in open data: Indigenous data sovereignty. In T. Davies et al. (Eds.), The State of Open Data. https://doi.org/10.47622/9781928331957
+
+29
+ANTES: 29.pdf
+DESPUES: 29 - Tsosie, K. S., et al. (2021). Indigenous data sovereignties and data sharing in biological anthropology. American Journal of Physical Anthropology, 174(2), 183-186. doi_10.1002 ajpa.241.pdf
+REFERENCIA: Tsosie, K. S., et al. (2021). Indigenous data sovereignties and data sharing in biological anthropology. American Journal of Physical Anthropology, 174(2), 183-186. https://doi.org/10.1002/ajpa.24120
+
+30
+ANTES: 30.pdf
+DESPUES: 30 - Burrell, J. (2016). How the machine 'thinks' Understanding opacity in machine learning algorithms. Big Data & Society, 3(1), 1-12. doi_10.1177 2053951715622512.pdf
+REFERENCIA: Burrell, J. (2016). How the machine 'thinks': Understanding opacity in machine learning algorithms. Big Data & Society, 3(1), 1-12. https://doi.org/10.1177/2053951715622512
+
+31
+ANTES: 31.pdf
+DESPUES: 31 - LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521, 436-444. doi_10.1038 nature14539.pdf
+REFERENCIA: LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521, 436-444. https://doi.org/10.1038/nature14539
+
+32
+ANTES: 32_affordance_compiled_intelligence_observable_only_cognitive_impedance_matching_for_no_meta_llm_integr.pdf
+DESPUES: 32 - Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. doi_10.48550 arXiv.2005.11401.pdf
+REFERENCIA: Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. https://doi.org/10.48550/arXiv.2005.11401
+
+33
+ANTES: 33_language_models_are_few_shot_learners.pdf
+DESPUES: 33 - Brown, T. B., et al. (2020). Language models are few-shot learners. doi_10.48550 arXiv.2005.14165.pdf
+REFERENCIA: Brown, T. B., et al. (2020). Language models are few-shot learners. https://doi.org/10.48550/arXiv.2005.14165
+
+34
+ANTES: 34_on_the_opportunities_and_risks_of_foundation_models.pdf
+DESPUES: 34 - Bommasani, R., et al. (2021). On the opportunities and risks of foundation models. doi_10.48550 arXiv.2108.07258.pdf
+REFERENCIA: Bommasani, R., et al. (2021). On the opportunities and risks of foundation models. https://doi.org/10.48550/arXiv.2108.07258
+
+35
+ANTES: 35.pdf
+DESPUES: 35 - Bender, E. M., et al. (2021). On the dangers of stochastic parrots Can language models be too big FAccT. doi_10.1145 3442188.3445922.pdf
+REFERENCIA: Bender, E. M., et al. (2021). On the dangers of stochastic parrots: Can language models be too big? FAccT. https://doi.org/10.1145/3442188.3445922
+
+36
+ANTES: 36_ai4people_an_ethical_framework_for_a_good_ai_society_opportunities_risks_principles_and_recommendati.pdf
+DESPUES: 36 - Floridi, L., et al. (2018). AI4People An ethical framework for a good AI society. Minds and Machines, 28, 689-707. doi_10.1007 s11023-018-9482-5.pdf
+REFERENCIA: Floridi, L., et al. (2018). AI4People: An ethical framework for a good AI society. Minds and Machines, 28, 689-707. https://doi.org/10.1007/s11023-018-9482-5
+
+37
+ANTES: 37_the_global_landscape_of_ai_ethics_guidelines.pdf
+DESPUES: 37 - Jobin, A., Ienca, M., & Vayena, E. (2019). The global landscape of AI ethics guidelines. Nature Machine Intelligence, 1, 389-399. doi_10.1038 s42256-019-0088-2.pdf
+REFERENCIA: Jobin, A., Ienca, M., & Vayena, E. (2019). The global landscape of AI ethics guidelines. Nature Machine Intelligence, 1, 389-399. https://doi.org/10.1038/s42256-019-0088-2
+
+38
+ANTES: 38_principles_alone_cannot_guarantee_ethical_ai.pdf
+DESPUES: 38 - Mittelstadt, B. (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence, 1, 501-507. doi_10.1038 s42256-019-0114-4.pdf
+REFERENCIA: Mittelstadt, B. (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence, 1, 501-507. https://doi.org/10.1038/s42256-019-0114-4
+
+39
+ANTES: 39.pdf
+DESPUES: 39 - Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nature Machine Intelligence, 1, 206-215. doi_10.1038.pdf
+REFERENCIA: Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nature Machine Intelligence, 1, 206-215. https://doi.org/10.1038/s42256-019-0048-x
+
+40
+ANTES: 40_a_survey_on_bias_and_fairness_in_machine_learning.pdf
+DESPUES: 40 - Mehrabi, N., et al. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35. doi_10.1145 3457607.pdf
+REFERENCIA: Mehrabi, N., et al. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35. https://doi.org/10.1145/3457607
+
+41
+ANTES: 41.pdf
+DESPUES: 41 - Selbst, A. D., et al. (2019). Fairness and abstraction in sociotechnical systems. FAccT. doi_10.1145 3287560.3287598.pdf
+REFERENCIA: Selbst, A. D., et al. (2019). Fairness and abstraction in sociotechnical systems. FAccT. https://doi.org/10.1145/3287560.3287598
+
+42
+ANTES: 42_datasheets_for_datasets.pdf
+DESPUES: 42 - Gebru, T., et al. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86-92. doi_10.1145 3458723.pdf
+REFERENCIA: Gebru, T., et al. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86-92. https://doi.org/10.1145/3458723
+
+43
+ANTES: 43_model_cards_for_model_reporting.pdf
+DESPUES: 43 - Mitchell, M., et al. (2019). Model Cards for Model Reporting. FAccT. doi_10.1145 3287560.3287596.pdf
+REFERENCIA: Mitchell, M., et al. (2019). Model Cards for Model Reporting. FAccT. https://doi.org/10.1145/3287560.3287596
+
+44
+ANTES: 44.pdf
+DESPUES: 44 - Raji, I. D., et al. (2020). Closing the AI accountability gap Defining an end-to-end framework for internal algorithmic auditing. FAccT. doi_10.1145 3351095.3372873.pdf
+REFERENCIA: Raji, I. D., et al. (2020). Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing. FAccT. https://doi.org/10.1145/3351095.3372873
+
+45
+ANTES: 45.pdf
+DESPUES: 45 - Wachter, S., Mittelstadt, B., & Russell, C. (2017). Counterfactual explanations without opening the black box. SSRN. doi_10.2139 ssrn.3063289.pdf
+REFERENCIA: Wachter, S., Mittelstadt, B., & Russell, C. (2017). Counterfactual explanations without opening the black box. SSRN. https://doi.org/10.2139/ssrn.3063289
+
+46
+ANTES: 46_big_data_privacy_and_covid_19_learning_from_humanitarian_expertise_in_data_protection.pdf
+DESPUES: 46 - Zwitter, A., & Gstrein, O. J. (2020). Big data, privacy and COVID-19. Journal of International Humanitarian Action, 5, 4. doi_10.1186 s41018-020-00072-6.pdf
+REFERENCIA: Zwitter, A., & Gstrein, O. J. (2020). Big data, privacy and COVID-19. Journal of International Humanitarian Action, 5, 4. https://doi.org/10.1186/s41018-020-00072-6
+
+47
+ANTES: 47.pdf
+DESPUES: 47 - Xu, X., et al. (2021). Artificial intelligence A powerful paradigm for scientific research. The Innovation, 2(4), 100179. doi_10.1016 j.xinn.2021.100179.pdf
+REFERENCIA: Xu, X., et al. (2021). Artificial intelligence: A powerful paradigm for scientific research. The Innovation, 2(4), 100179. https://doi.org/10.1016/j.xinn.2021.100179
+
+48
+ANTES: 48.pdf
+DESPUES: 48 - Crawford, K., & Calo, R. (2016). There is a blind spot in AI research. Nature, 538, 311-313. doi_10.1038 538311a.pdf
+REFERENCIA: Crawford, K., & Calo, R. (2016). There is a blind spot in AI research. Nature, 538, 311-313. https://doi.org/10.1038/538311a
+
+49
+ANTES: 49_ai_can_be_sexist_and_racist_it_s_time_to_make_it_fair.pdf
+DESPUES: 49 - Zou, J., & Schiebinger, L. (2018). AI can be sexist and racist - it is time to make it fair. Nature, 559, 324-326. doi_10.1038 d41586-018-05707-8.pdf
+REFERENCIA: Zou, J., & Schiebinger, L. (2018). AI can be sexist and racist - it is time to make it fair. Nature, 559, 324-326. https://doi.org/10.1038/d41586-018-05707-8
+
+50
+ANTES: 50.pdf
+DESPUES: 50 - Ostrom, E. (1990). Governing the Commons The Evolution of Institutions for Collective Action. Cambridge University Press. doi_10.1017 CBO9780511807763.pdf
+REFERENCIA: Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press. https://doi.org/10.1017/CBO9780511807763

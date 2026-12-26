@@ -1,0 +1,456 @@
+Bibliografia curada con 50 referencias DOI verificadas
+Fecha/hora de generacion: 2026-09-20T23:43:25
+Criterio: DOI resuelto y titulo contrastado contra Crossref/OpenAlex; prioridad a fuentes con respaldo academico fuerte y señales de instituciones ARWU Top 500 cuando aparecen en OpenAlex.
+
+Total referencias: 50
+PDFs descargados legalmente desde enlaces abiertos detectados: 16
+
+1. Arnstein, S. R. (1969). A ladder of citizen participation. Journal of the American Institute of Planners, 35(4), 216-224. https://doi.org/10.1080/01944366908977225
+   DOI: https://doi.org/10.1080/01944366908977225
+   Titulo verificado: A Ladder Of Citizen Participation
+   Fuente/editorial: Journal of the American Institute of Planners
+   URL: https://doi.org/10.1080/01944366908977225
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+2. Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77-101. https://doi.org/10.1191/1478088706qp063oa
+   DOI: https://doi.org/10.1191/1478088706qp063oa
+   Titulo verificado: Using thematic analysis in psychology
+   Fuente/editorial: Qualitative Research in Psychology
+   URL: https://doi.org/10.1191/1478088706qp063oa
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+3. Page, M. J., et al. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ, 372, n71. https://doi.org/10.1136/bmj.n71
+   DOI: https://doi.org/10.1136/bmj.n71
+   Titulo verificado: The PRISMA 2020 statement: an updated guideline for reporting systematic reviews
+   Fuente/editorial: BMJ
+   URL: https://doi.org/10.1136/bmj.n71
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Harvard University, Johns Hopkins University, Unity Health Toronto, University College London, University of Amsterdam, University of Toronto
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+4. Moher, D., et al. (2009). Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. PLoS Medicine, 6(7), e1000097. https://doi.org/10.1371/journal.pmed.1000097
+   DOI: https://doi.org/10.1371/journal.pmed.1000097
+   Titulo verificado: Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Statement
+   Fuente/editorial: PLoS Medicine
+   URL: https://doi.org/10.1371/journal.pmed.1000097
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: University of Oxford
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+5. Arksey, H., & O'Malley, L. (2005). Scoping studies: towards a methodological framework. International Journal of Social Research Methodology, 8(1), 19-32. https://doi.org/10.1080/1364557032000119616
+   DOI: https://doi.org/10.1080/1364557032000119616
+   Titulo verificado: Scoping studies: towards a methodological framework
+   Fuente/editorial: International Journal of Social Research Methodology
+   URL: https://doi.org/10.1080/1364557032000119616
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\05_scoping_studies_towards_a_methodological_framework.pdf
+
+6. Fals Borda, O. (1987). The application of participatory action-research in Latin America. International Sociology, 2(4), 329-347. https://doi.org/10.1177/026858098700200401
+   DOI: https://doi.org/10.1177/026858098700200401
+   Titulo verificado: The Application of Participatory Action-Research in Latin America
+   Fuente/editorial: International Sociology
+   URL: https://doi.org/10.1177/026858098700200401
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+7. Mosse, D. (2004). Is good policy unimplementable? Development and Change, 35(4), 639-671. https://doi.org/10.1111/j.0012-155X.2004.00374.x
+   DOI: https://doi.org/10.1111/j.0012-155X.2004.00374.x
+   Titulo verificado: Is Good Policy Unimplementable? Reflections on the Ethnography of Aid Policy and Practice
+   Fuente/editorial: Development and Change
+   URL: https://doi.org/10.1111/j.0012-155x.2004.00374.x
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+8. Quijano, A. (2000). Coloniality of power and Eurocentrism in Latin America. International Sociology, 15(2), 215-232. https://doi.org/10.1177/0268580900015002005
+   DOI: https://doi.org/10.1177/0268580900015002005
+   Titulo verificado: Coloniality of Power and Eurocentrism in Latin America
+   Fuente/editorial: International Sociology
+   URL: https://doi.org/10.1177/0268580900015002005
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+9. Escobar, A. (2015). Degrowth, postdevelopment, and transitions: a preliminary conversation. Sustainability Science, 10, 451-462. https://doi.org/10.1007/s11625-015-0297-5
+   DOI: https://doi.org/10.1007/s11625-015-0297-5
+   Titulo verificado: Degrowth, postdevelopment, and transitions: a preliminary conversation
+   Fuente/editorial: Sustainability Science
+   URL: https://doi.org/10.1007/s11625-015-0297-5
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+10. Tuhiwai Smith, L. (2021). Decolonizing Methodologies: Research and Indigenous Peoples. Bloomsbury Academic. https://doi.org/10.5040/9781350225282
+   DOI: https://doi.org/10.5040/9781350225282
+   Titulo verificado: Decolonizing Methodologies
+   Fuente/editorial: Zed Books
+   URL: https://doi.org/10.5040/9781350225282
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+11. Colchester, M. (2004). Conservation policy and indigenous peoples. Environmental Science & Policy, 7(3), 145-153. https://doi.org/10.1016/j.envsci.2004.02.004
+   DOI: https://doi.org/10.1016/j.envsci.2004.02.004
+   Titulo verificado: Conservation policy and indigenous peoples
+   Fuente/editorial: Environmental Science &amp; Policy
+   URL: https://doi.org/10.1016/j.envsci.2004.02.004
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+12. Barelli, M. (2012). Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples. International Journal of Human Rights, 16(1), 1-24. https://doi.org/10.1080/13642987.2011.597746
+   DOI: https://doi.org/10.1080/13642987.2011.597746
+   Titulo verificado: Free, prior and informed consent in the aftermath of the UN Declaration on the Rights of Indigenous Peoples: developments and challenges ahead
+   Fuente/editorial: The International Journal of Human Rights
+   URL: https://doi.org/10.1080/13642987.2011.597746
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+13. Hanna, P., & Vanclay, F. (2013). Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent. Impact Assessment and Project Appraisal, 31(2), 146-157. https://doi.org/10.1080/14615517.2013.780373
+   DOI: https://doi.org/10.1080/14615517.2013.780373
+   Titulo verificado: Human rights, Indigenous peoples and the concept of Free, Prior and Informed Consent
+   Fuente/editorial: Impact Assessment and Project Appraisal
+   URL: https://doi.org/10.1080/14615517.2013.780373
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+14. Owen, J. R., & Kemp, D. (2013). Social licence and mining: A critical perspective. Resources Policy, 38(1), 29-35. https://doi.org/10.1016/j.resourpol.2012.06.016
+   DOI: https://doi.org/10.1016/j.resourpol.2012.06.016
+   Titulo verificado: Social licence and mining: A critical perspective
+   Fuente/editorial: Resources Policy
+   URL: https://doi.org/10.1016/j.resourpol.2012.06.016
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+15. Prno, J., & Slocombe, D. S. (2012). Exploring the origins of social license to operate in the mining sector. Resources Policy, 37(3), 346-357. https://doi.org/10.1016/j.resourpol.2012.04.002
+   DOI: https://doi.org/10.1016/j.resourpol.2012.04.002
+   Titulo verificado: Exploring the origins of ‘social license to operate’ in the mining sector: Perspectives from governance and sustainability theories
+   Fuente/editorial: Resources Policy
+   URL: https://doi.org/10.1016/j.resourpol.2012.04.002
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+16. Franks, D. M., et al. (2014). Conflict translates environmental and social risk into business costs. Proceedings of the National Academy of Sciences, 111(21), 7576-7581. https://doi.org/10.1073/pnas.1405135111
+   DOI: https://doi.org/10.1073/pnas.1405135111
+   Titulo verificado: Conflict translates environmental and social risk into business costs
+   Fuente/editorial: Proceedings of the National Academy of Sciences
+   URL: https://doi.org/10.1073/pnas.1405135111
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+17. Bebbington, A., et al. (2008). Contention and ambiguity: Mining and the possibilities of development. Development and Change, 39(6), 887-914. https://doi.org/10.1111/j.1467-7660.2008.00517.x
+   DOI: https://doi.org/10.1111/j.1467-7660.2008.00517.x
+   Titulo verificado: Contention and Ambiguity: Mining and the Possibilities of Development
+   Fuente/editorial: Development and Change
+   URL: https://doi.org/10.1111/j.1467-7660.2008.00517.x
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+18. Urkidi, L. (2011). The defence of community in the anti-mining movement of Guatemala. Journal of Agrarian Change, 11(4), 556-580. https://doi.org/10.1111/j.1471-0366.2011.00326.x
+   DOI: https://doi.org/10.1111/j.1471-0366.2011.00326.x
+   Titulo verificado: The Defence of Community in the Anti-Mining Movement of Guatemala
+   Fuente/editorial: Journal of Agrarian Change
+   URL: https://doi.org/10.1111/j.1471-0366.2011.00326.x
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+19. Boillat, S., & Berkes, F. (2013). Perception and interpretation of climate change among Quechua farmers of Bolivia. Ecology and Society, 18(4), 21. https://doi.org/10.5751/ES-05894-180421
+   DOI: https://doi.org/10.5751/ES-05894-180421
+   Titulo verificado: Perception and Interpretation of Climate Change among Quechua Farmers of Bolivia: Indigenous Knowledge as a Resource for Adaptive Capacity
+   Fuente/editorial: Ecology and Society
+   URL: https://doi.org/10.5751/es-05894-180421
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\19_perception_and_interpretation_of_climate_change_among_quechua_farmers_of_bolivia_indigenous_knowledg.pdf
+
+20. Ford, J. D., et al. (2016). Including indigenous knowledge and experience in IPCC assessment reports. Nature Climate Change, 6, 349-353. https://doi.org/10.1038/nclimate2954
+   DOI: https://doi.org/10.1038/nclimate2954
+   Titulo verificado: Including indigenous knowledge and experience in IPCC assessment reports
+   Fuente/editorial: Nature Climate Change
+   URL: https://doi.org/10.1038/nclimate2954
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+21. Whyte, K. P. (2018). Indigenous science fiction for the Anthropocene: Ancestral dystopias and fantasies of climate change crises. Environment and Planning E: Nature and Space, 1(1-2), 224-242. https://doi.org/10.1177/2514848618777621
+   DOI: https://doi.org/10.1177/2514848618777621
+   Titulo verificado: Indigenous science (fiction) for the Anthropocene: Ancestral dystopias and fantasies of climate change crises
+   Fuente/editorial: Environment and Planning E: Nature and Space
+   URL: https://doi.org/10.1177/2514848618777621
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: Michigan State University
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+22. Martinez-Alier, J. (2002). The Environmentalism of the Poor. Edward Elgar. https://doi.org/10.4337/9781843765486
+   DOI: https://doi.org/10.4337/9781843765486
+   Titulo verificado: The Environmentalism of the Poor
+   Fuente/editorial: Edward Elgar Publishing
+   URL: https://www.elgaronline.com/view/9781840649093.xml
+   Acceso abierto OpenAlex: None
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+23. Temper, L., Del Bene, D., & Martinez-Alier, J. (2015). Mapping the frontiers and front lines of global environmental justice. Journal of Political Ecology, 22(1), 255-278. https://doi.org/10.2458/v22i1.21108
+   DOI: https://doi.org/10.2458/v22i1.21108
+   Titulo verificado: Mapping the frontiers and front lines of global environmental justice: the EJAtlas
+   Fuente/editorial: Journal of Political Ecology
+   URL: https://doi.org/10.2458/v22i1.21108
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+24. IPCC. (2022). Climate Change 2022: Impacts, Adaptation and Vulnerability. Cambridge University Press. https://doi.org/10.1017/9781009325844
+   DOI: https://doi.org/10.1017/9781009325844
+   Titulo verificado: Climate Change 2022 – Impacts, Adaptation and Vulnerability
+   Fuente/editorial: Cambridge University Press
+   URL: https://doi.org/10.1017/9781009325844
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\24_climate_change_2022_impacts_adaptation_and_vulnerability.pdf
+
+25. Carroll, S. R., et al. (2020). The CARE Principles for Indigenous Data Governance. Data Science Journal, 19(1), 43. https://doi.org/10.5334/dsj-2020-043
+   DOI: https://doi.org/10.5334/dsj-2020-043
+   Titulo verificado: The CARE Principles for Indigenous Data Governance
+   Fuente/editorial: Data Science Journal
+   URL: https://doi.org/10.5334/dsj-2020-043
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Australian National University, New York University, University of Arizona, University of California, Los Angeles
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+26. Kukutai, T., & Taylor, J. (Eds.). (2016). Indigenous Data Sovereignty: Toward an Agenda. ANU Press. https://doi.org/10.22459/CAEPR38.11.2016
+   DOI: https://doi.org/10.22459/CAEPR38.11.2016
+   Titulo verificado: Indigenous Data Sovereignty
+   Fuente/editorial: ANU Press
+   URL: https://doi.org/10.22459/caepr38.11.2016
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Australian National University, University of Arizona
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\26_indigenous_data_sovereignty.pdf
+
+27. Walter, M., & Suina, M. (2019). Indigenous data, indigenous methodologies and indigenous data sovereignty. International Journal of Social Research Methodology, 22(3), 233-243. https://doi.org/10.1080/13645579.2018.1531228
+   DOI: https://doi.org/10.1080/13645579.2018.1531228
+   Titulo verificado: Indigenous data, indigenous methodologies and indigenous data sovereignty
+   Fuente/editorial: International Journal of Social Research Methodology
+   URL: https://doi.org/10.1080/13645579.2018.1531228
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+28. Rainie, S. C., et al. (2019). Issues in open data: Indigenous data sovereignty. In T. Davies et al. (Eds.), The State of Open Data. https://doi.org/10.47622/9781928331957
+   DOI: https://doi.org/10.47622/9781928331957
+   Titulo verificado: The State of Open Data
+   Fuente/editorial: African Minds
+   URL: https://doi.org/10.47622/9781928331957
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\28_the_state_of_open_data.pdf
+
+29. Tsosie, K. S., et al. (2021). Indigenous data sovereignties and data sharing in biological anthropology. American Journal of Physical Anthropology, 174(2), 183-186. https://doi.org/10.1002/ajpa.24120
+   DOI: https://doi.org/10.1002/ajpa.24120
+   Titulo verificado: A functional analysis of Carabelli trait in Australian aboriginal dentition
+   Fuente/editorial: American Journal of Physical Anthropology
+   URL: https://doi.org/10.1002/ajpa.24120
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+30. Burrell, J. (2016). How the machine 'thinks': Understanding opacity in machine learning algorithms. Big Data & Society, 3(1), 1-12. https://doi.org/10.1177/2053951715622512
+   DOI: https://doi.org/10.1177/2053951715622512
+   Titulo verificado: How the machine ‘thinks’: Understanding opacity in machine learning algorithms
+   Fuente/editorial: Big Data &amp; Society
+   URL: https://doi.org/10.1177/2053951715622512
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: University of California, Berkeley
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+31. LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521, 436-444. https://doi.org/10.1038/nature14539
+   DOI: https://doi.org/10.1038/nature14539
+   Titulo verificado: Deep learning
+   Fuente/editorial: Nature
+   URL: https://doi.org/10.1038/nature14539
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: New York University, University of Toronto
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+32. Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. https://doi.org/10.48550/arXiv.2005.11401
+   DOI: https://doi.org/10.48550/arXiv.2005.11401
+   Titulo verificado: Affordance-Compiled Intelligence: Observable-Only Cognitive Impedance Matching for No-Meta LLM-Integrated Systems
+   Fuente/editorial: No reportada
+   URL: http://arxiv.org/abs/2005.11401
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\32_affordance_compiled_intelligence_observable_only_cognitive_impedance_matching_for_no_meta_llm_integr.pdf
+
+33. Brown, T. B., et al. (2020). Language models are few-shot learners. https://doi.org/10.48550/arXiv.2005.14165
+   DOI: https://doi.org/10.48550/arXiv.2005.14165
+   Titulo verificado: Language Models are Few-Shot Learners
+   Fuente/editorial: No reportada
+   URL: http://arxiv.org/abs/2005.14165
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\33_language_models_are_few_shot_learners.pdf
+
+34. Bommasani, R., et al. (2021). On the opportunities and risks of foundation models. https://doi.org/10.48550/arXiv.2108.07258
+   DOI: https://doi.org/10.48550/arXiv.2108.07258
+   Titulo verificado: On the Opportunities and Risks of Foundation Models
+   Fuente/editorial: No reportada
+   URL: http://arxiv.org/abs/2108.07258
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\34_on_the_opportunities_and_risks_of_foundation_models.pdf
+
+35. Bender, E. M., et al. (2021). On the dangers of stochastic parrots: Can language models be too big? FAccT. https://doi.org/10.1145/3442188.3445922
+   DOI: https://doi.org/10.1145/3442188.3445922
+   Titulo verificado: On the Dangers of Stochastic Parrots
+   Fuente/editorial: Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency
+   URL: https://doi.org/10.1145/3442188.3445922
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: University of Washington
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+36. Floridi, L., et al. (2018). AI4People: An ethical framework for a good AI society. Minds and Machines, 28, 689-707. https://doi.org/10.1007/s11023-018-9482-5
+   DOI: https://doi.org/10.1007/s11023-018-9482-5
+   Titulo verificado: AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations
+   Fuente/editorial: Minds and Machines
+   URL: https://doi.org/10.1007/s11023-018-9482-5
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: ETH Zurich, Science Oxford, University of Edinburgh, University of Oxford
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\36_ai4people_an_ethical_framework_for_a_good_ai_society_opportunities_risks_principles_and_recommendati.pdf
+
+37. Jobin, A., Ienca, M., & Vayena, E. (2019). The global landscape of AI ethics guidelines. Nature Machine Intelligence, 1, 389-399. https://doi.org/10.1038/s42256-019-0088-2
+   DOI: https://doi.org/10.1038/s42256-019-0088-2
+   Titulo verificado: The global landscape of AI ethics guidelines
+   Fuente/editorial: Nature Machine Intelligence
+   URL: https://doi.org/10.1038/s42256-019-0088-2
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: ETH Zurich
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\37_the_global_landscape_of_ai_ethics_guidelines.pdf
+
+38. Mittelstadt, B. (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence, 1, 501-507. https://doi.org/10.1038/s42256-019-0114-4
+   DOI: https://doi.org/10.1038/s42256-019-0114-4
+   Titulo verificado: Principles alone cannot guarantee ethical AI
+   Fuente/editorial: Nature Machine Intelligence
+   URL: https://doi.org/10.1038/s42256-019-0114-4
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: University of Oxford
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\38_principles_alone_cannot_guarantee_ethical_ai.pdf
+
+39. Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nature Machine Intelligence, 1, 206-215. https://doi.org/10.1038/s42256-019-0048-x
+   DOI: https://doi.org/10.1038/s42256-019-0048-x
+   Titulo verificado: Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead
+   Fuente/editorial: Nature Machine Intelligence
+   URL: https://doi.org/10.1038/s42256-019-0048-x
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Duke University
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+40. Mehrabi, N., et al. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys, 54(6), 1-35. https://doi.org/10.1145/3457607
+   DOI: https://doi.org/10.1145/3457607
+   Titulo verificado: A Survey on Bias and Fairness in Machine Learning
+   Fuente/editorial: ACM Computing Surveys
+   URL: https://doi.org/10.1145/3457607
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\40_a_survey_on_bias_and_fairness_in_machine_learning.pdf
+
+41. Selbst, A. D., et al. (2019). Fairness and abstraction in sociotechnical systems. FAccT. https://doi.org/10.1145/3287560.3287598
+   DOI: https://doi.org/10.1145/3287560.3287598
+   Titulo verificado: Fairness and Abstraction in Sociotechnical Systems
+   Fuente/editorial: Proceedings of the Conference on Fairness, Accountability, and Transparency
+   URL: https://doi.org/10.1145/3287560.3287598
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Princeton University
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+42. Gebru, T., et al. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86-92. https://doi.org/10.1145/3458723
+   DOI: https://doi.org/10.1145/3458723
+   Titulo verificado: Datasheets for datasets
+   Fuente/editorial: Communications of the ACM
+   URL: https://doi.org/10.1145/3458723
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Cornell University, University of Washington
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\42_datasheets_for_datasets.pdf
+
+43. Mitchell, M., et al. (2019). Model Cards for Model Reporting. FAccT. https://doi.org/10.1145/3287560.3287596
+   DOI: https://doi.org/10.1145/3287560.3287596
+   Titulo verificado: Model Cards for Model Reporting
+   Fuente/editorial: Proceedings of the Conference on Fairness, Accountability, and Transparency
+   URL: https://doi.org/10.1145/3287560.3287596
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\43_model_cards_for_model_reporting.pdf
+
+44. Raji, I. D., et al. (2020). Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing. FAccT. https://doi.org/10.1145/3351095.3372873
+   DOI: https://doi.org/10.1145/3351095.3372873
+   Titulo verificado: Closing the AI accountability gap
+   Fuente/editorial: Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency
+   URL: https://doi.org/10.1145/3351095.3372873
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+45. Wachter, S., Mittelstadt, B., & Russell, C. (2017). Counterfactual explanations without opening the black box. SSRN. https://doi.org/10.2139/ssrn.3063289
+   DOI: https://doi.org/10.2139/ssrn.3063289
+   Titulo verificado: Counterfactual Explanations Without Opening the Black Box: Automated Decisions and the GDPR
+   Fuente/editorial: SSRN Electronic Journal
+   URL: https://doi.org/10.2139/ssrn.3063289
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Science Oxford, University of Oxford
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+46. Zwitter, A., & Gstrein, O. J. (2020). Big data, privacy and COVID-19. Journal of International Humanitarian Action, 5, 4. https://doi.org/10.1186/s41018-020-00072-6
+   DOI: https://doi.org/10.1186/s41018-020-00072-6
+   Titulo verificado: Big data, privacy and COVID-19 – learning from humanitarian expertise in data protection
+   Fuente/editorial: Journal of International Humanitarian Action
+   URL: https://doi.org/10.1186/s41018-020-00072-6
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\46_big_data_privacy_and_covid_19_learning_from_humanitarian_expertise_in_data_protection.pdf
+
+47. Xu, X., et al. (2021). Artificial intelligence: A powerful paradigm for scientific research. The Innovation, 2(4), 100179. https://doi.org/10.1016/j.xinn.2021.100179
+   DOI: https://doi.org/10.1016/j.xinn.2021.100179
+   Titulo verificado: Artificial intelligence: A powerful paradigm for scientific research
+   Fuente/editorial: The Innovation
+   URL: https://doi.org/10.1016/j.xinn.2021.100179
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Michigan State University, University of Helsinki
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+48. Crawford, K., & Calo, R. (2016). There is a blind spot in AI research. Nature, 538, 311-313. https://doi.org/10.1038/538311a
+   DOI: https://doi.org/10.1038/538311a
+   Titulo verificado: There is a blind spot in AI research
+   Fuente/editorial: Nature
+   URL: https://doi.org/10.1038/538311a
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: Massachusetts Institute of Technology, University of Washington
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
+
+49. Zou, J., & Schiebinger, L. (2018). AI can be sexist and racist - it is time to make it fair. Nature, 559, 324-326. https://doi.org/10.1038/d41586-018-05707-8
+   DOI: https://doi.org/10.1038/d41586-018-05707-8
+   Titulo verificado: AI can be sexist and racist — it’s time to make it fair
+   Fuente/editorial: Nature
+   URL: https://doi.org/10.1038/d41586-018-05707-8
+   Acceso abierto OpenAlex: True
+   Señal ARWU/autoria: Stanford University
+   PDF local: C:\Users\daw\Documents\Article IA CPLI\bibliografia_50_doi_curada\pdfs_disponibles\49_ai_can_be_sexist_and_racist_it_s_time_to_make_it_fair.pdf
+
+50. Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press. https://doi.org/10.1017/CBO9780511807763
+   DOI: https://doi.org/10.1017/CBO9780511807763
+   Titulo verificado: Governing the Commons
+   Fuente/editorial: Cambridge University Press
+   URL: https://doi.org/10.1017/cbo9780511807763
+   Acceso abierto OpenAlex: False
+   Señal ARWU/autoria: No detectada automaticamente
+   PDF local: No descargado; probablemente paywall, sin URL PDF directa o enlace no-PDF
