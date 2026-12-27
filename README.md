@@ -1,28 +1,22 @@
 # AI CPLI Colombia — versiones de trabajo
 
-Repositorio del artículo sobre inteligencia artificial, cosmovisiones indígenas, territorio, consulta previa y proyectos, obras o actividades (POA) minero-energéticos en Colombia.
+Repositorio de trabajo del artículo sobre inteligencia artificial, cosmovisiones indígenas, territorio, consulta previa y proyectos, obras o actividades (POA) minero-energéticos en Colombia.
 
 ## Versión actual
 
-- `versiones/AI_CPLI_Colombia_v1.4_armonia_argumental.docx`: versión actual. Aclara CPLI/CLPI, reduce repeticiones y ordena la discusión en torno al mecanismo de incidencia, la perspectiva técnica, los casos comparados y los límites de evidencia.
-- `AUDITORIA_VERSION_1.4.md`: hilo argumental, armonización, verificaciones y límites.
-- `versiones/AI_CPLI_Colombia_v1.3_IA_cosmovision_territorio.docx` y `AUDITORIA_VERSION_1.3.md`: versión anterior y su auditoría.
-- `NUEVAS_REFERENCIAS_DOI_VERSION_1.3.md`: DOI añadidos o sustituidos, pertinencia, licencia y acceso a texto completo.
-- `revise_manuscript_v4.py`: generador de v1.3 a partir de v1.2.
-- `revise_manuscript_v5.py`: generador de v1.4 a partir de v1.3.
+- `versiones/AI_CPLI_Colombia_v1.6_EGGP_UChile_anonimizado.docx`: manuscrito de trabajo ciego, preparado para revisar requisitos de la convocatoria REGGP V25_N48 de la Universidad de Chile. Corrige la autoría de la Circular 12/2024 y normaliza las primeras citas de DANE y ANDJE.
+- `AUDITORIA_VERSION_1.6_EGGP.md`: revisión de fuentes, citas, límites y adecuación editorial.
+- `FUENTES_Y_ACCESOS_v1.6.md`: ocho DOI incorporados desde el corpus auditado anterior y el estado de acceso local de los referentes relevantes.
+- `preparacion_envio_EGGP/`: lista de control, borrador de carta, ficha de declaraciones y alternativas editoriales. Los campos no comprobables están marcados para completar.
 
-La versión 1.4 conserva 50 DOI únicos y todas las referencias DOI citadas en el cuerpo. Se completaron las autorías que antes estaban abreviadas como “et al.” y se corrigió el año de Mehrabi et al. a 2021. No se abrió ningún visualizador; la conversión de OpenOffice no terminó, así que la paginación aún requiere comprobación visual.
+## Flujo del argumento y límites
 
-## Versiones y fuentes
+El artículo relaciona la mediación informativa de la IA con conocimiento, territorio y autoridad; ubica la consulta previa y los POA minero-energéticos; distingue el ONCPLI público de la experiencia ETL + IA que relata el autor; y contrasta casos australianos de monitoreo dirigido o coproducido por comunidades indígenas. No presenta esos casos como prueba de resultados en Colombia. El manuscrito no incluye trabajo de campo ni mediciones de precisión, impacto o consumo del flujo.
 
-- El DOCX y PDF originales se conservan en la raíz sin modificar.
-- `versiones/AI_CPLI_Colombia_v1.1_revision_citas.docx` y `versiones/AI_CPLI_Colombia_v1.2_IA_territorio_consulta.docx` preservan versiones anteriores.
-- Las versiones 1.3 y 1.4 preservan las iteraciones argumentales y bibliográficas posteriores.
-- `Referentes - Articulos rev/` contiene los PDF locales disponibles y accesos `.url` a las fuentes editoriales o repositorios.
-- `bibliografia_50_doi_curada_20260920_234121.json`, `referencias_bibliograficas_50doi_20260920_234121.txt` y `AUDITORIA_REFERENCIAS_CROSSREF.txt` documentan el corpus DOI inicial y sus revisiones.
+## Versiones anteriores
+
+Las versiones 1.1–1.5 y sus auditorías se conservan como historial editorial. Los archivos fuente originales permanecen en el repositorio de trabajo. `Referentes - Articulos rev/` contiene PDFs locales disponibles y accesos `.url` a editoriales o repositorios. La disponibilidad local no implica que todos los textos completos estén descargados.
 
 ## Criterio bibliográfico
 
-La bibliografía del manuscrito contiene 50 publicaciones académicas con DOI y 10 fuentes normativas, jurisprudenciales o institucionales con URL oficial. Las fuentes jurídicas e institucionales se registran sin DOI cuando no lo tienen. Los DOI se cotejaron con Crossref, páginas editoriales y repositorios; la resolución del DOI no sustituye el juicio sobre la idoneidad de la fuente.
-
-El artículo distingue la plataforma pública ONCPLI de la experiencia ETL + IA que reporta el autor y de la línea actual de POA que también reporta. El texto no afirma impactos comunitarios evaluados donde no se dispone de documentación independiente.
+El manuscrito actual contiene 50 publicaciones académicas con DOI único y siete referencias normativas, jurisprudenciales o institucionales con URL oficial. Las fuentes legales e institucionales sin DOI se registran con su URL oficial; no se inventan identificadores. Las referencias y limitaciones de evidencia se documentan en la auditoría de la versión 1.6.
