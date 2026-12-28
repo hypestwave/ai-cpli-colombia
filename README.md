@@ -6,7 +6,7 @@ Repositorio de trabajo del artículo sobre inteligencia artificial, cosmovisione
 
 - `versiones/AI_CPLI_Colombia_v1.6_EGGP_UChile_anonimizado.docx`: manuscrito de trabajo ciego, preparado para revisar requisitos de la convocatoria REGGP V25_N48 de la Universidad de Chile. Corrige la autoría de la Circular 12/2024 y normaliza las primeras citas de DANE y ANDJE.
 - `AUDITORIA_VERSION_1.6_EGGP.md`: revisión de fuentes, citas, límites y adecuación editorial.
-- `FUENTES_Y_ACCESOS_v1.6.md`: ocho DOI incorporados desde el corpus auditado anterior y el estado de acceso local de los referentes relevantes.
+- `FUENTES_Y_ACCESOS_v1.6.md`: estado de los 50 DOI, ocho incorporados y ocho retirados frente a la auditoría anterior, y diferencia entre PDF local y acceso por enlace.
 - `preparacion_envio_EGGP/`: lista de control, borrador de carta, ficha de declaraciones y alternativas editoriales. Los campos no comprobables están marcados para completar.
 
 ## Flujo del argumento y límites
